@@ -2,7 +2,7 @@
 
 from decimal import Decimal
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, StrictBool, field_validator
 
 
 class TaoKichThuoc(BaseModel):
@@ -40,6 +40,12 @@ class CapNhatKichThuoc(BaseModel):
         if gia_tri is None:
             raise ValueError("Ten kich thuoc va trang thai khong duoc la null")
         return gia_tri
+
+
+class CapNhatTrangThaiKichThuoc(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    trang_thai: StrictBool
 
 
 class ThongTinKichThuoc(BaseModel):

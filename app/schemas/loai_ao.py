@@ -2,7 +2,7 @@
 
 from datetime import datetime
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, StrictBool, field_validator
 
 
 class TaoLoaiAo(BaseModel):
@@ -21,15 +21,20 @@ class CapNhatLoaiAo(BaseModel):
     )
     mo_ta: str | None = Field(default=None, max_length=1000)
     hinh_anh: str | None = Field(default=None, max_length=500)
-    trang_thai: bool | None = None
 
-    @field_validator("ten_loai_ao", "trang_thai")
+    @field_validator("ten_loai_ao")
     @classmethod
-    def khong_cho_phep_null(cls, gia_tri: str | bool | None) -> str | bool:
-        """Cho phep bo qua truong, nhung khong gan NULL cho cot bat buoc."""
+    def khong_cho_phep_null(cls, gia_tri: str | None) -> str:
+        """Cho phep bo qua ten loai ao, nhung khong gan NULL."""
         if gia_tri is None:
-            raise ValueError("Ten loai ao va trang thai khong duoc la null")
+            raise ValueError("Ten loai ao khong duoc la null")
         return gia_tri
+
+
+class CapNhatTrangThaiLoaiAo(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    trang_thai: StrictBool
 
 
 class ThongTinLoaiAo(BaseModel):
