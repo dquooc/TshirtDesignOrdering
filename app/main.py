@@ -6,6 +6,8 @@ from fastapi.responses import JSONResponse
 from app.api.admin import router as router_quan_tri
 from app.api.auth import router as auth_router
 from app.api.bien_the_san_pham import router as router_bien_the
+from app.api.don_hang import router as router_don_hang
+from app.api.gio_hang import router as router_gio_hang
 from app.api.health import router as health_router
 from app.api.hinh_anh_san_pham import router as router_hinh_anh
 from app.api.kich_thuoc import router as router_kich_thuoc
@@ -13,6 +15,7 @@ from app.api.kiem_tra_model import router as kiem_tra_model_router
 from app.api.loai_ao import router as router_loai_ao
 from app.api.mau_sac import router as router_mau_sac
 from app.api.san_pham import router as router_san_pham
+from app.api.thiet_ke import router as router_thiet_ke
 from app.api.vung_thiet_ke import router as router_vung_thiet_ke
 
 
@@ -48,3 +51,6 @@ app.include_router(router_san_pham)
 app.include_router(router_bien_the)
 app.include_router(router_hinh_anh)
 app.include_router(router_vung_thiet_ke)
+app.include_router(router_thiet_ke)
+app.include_router(router_gio_hang)
+app.include_router(router_don_hang)

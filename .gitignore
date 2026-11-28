@@ -3,3 +3,13 @@ venv/
 __pycache__/
 *.py[cod]
 *.log
+
+# Cấu hình cục bộ, môi trường và dữ liệu sử dụng khi phát triển
+.env.*
+!.env.example
+.venv/
+env/
+.pytest_cache/
+node_modules/
+uploads/
+/DuLieuMau_TshirtDesignOrdering.sql
