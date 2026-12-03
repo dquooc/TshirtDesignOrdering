@@ -8,6 +8,7 @@ from pydantic import AfterValidator, BaseModel, ConfigDict, Field, field_validat
 
 from app.schemas.bien_the_san_pham import GIA_TRI_INT_TOI_DA
 from app.schemas.san_pham import kiem_tra_do_dai_nvarchar
+from app.schemas.san_xuat import DuLieuSanXuat
 
 
 # Cac gia tri dung theo CHECK constraint cua SQL Server.
@@ -65,6 +66,8 @@ class ThongTinTomTatDonHang(BaseModel):
 
 
 class ThongTinDonHang(BaseModel):
+    ly_do_yeu_cau_huy: str | None = None
+
     model_config = ConfigDict(from_attributes=True)
 
     ma_don_hang: int
@@ -90,7 +93,7 @@ class ThongTinChiTietDonHang(BaseModel):
     ma_chi_tiet_don_hang: int
     ma_don_hang: int
     ma_bien_the: int
-    # Chi la tham chieu thiet ke goc, khong phai ban chup luc dat hang.
+    # Bản thiết kế được khóa sau lần đặt đầu tiên.
     ma_ban_thiet_ke: int | None
     so_luong: int = Field(gt=0, le=GIA_TRI_INT_TOI_DA)
     don_gia: SoTienDonHang
@@ -99,9 +102,17 @@ class ThongTinChiTietDonHang(BaseModel):
 
 
 class ThongTinDongDonHang(ThongTinChiTietDonHang):
+    du_lieu_san_xuat: DuLieuSanXuat | None = None
     ten_san_pham: str | None = None
     ten_mau: str | None = None
     ten_kich_thuoc: str | None = None
+
+    @field_validator("du_lieu_san_xuat", mode="before")
+    @classmethod
+    def doc_json_san_xuat(cls, gia_tri: str | DuLieuSanXuat | dict | None) -> DuLieuSanXuat | dict | None:
+        if isinstance(gia_tri, str):
+            return DuLieuSanXuat.model_validate_json(gia_tri)
+        return gia_tri
 
 
 class ChiTietDayDuDonHang(BaseModel):
@@ -118,3 +129,9 @@ class CapNhatTrangThaiDonHang(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     trang_thai: TrangThaiDonHang
+
+
+class HuyDonHang(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    ly_do: Annotated[str, Field(min_length=1, max_length=450, pattern=r"\S"),
+        AfterValidator(lambda gia_tri: kiem_tra_do_dai_nvarchar(gia_tri, 450))]

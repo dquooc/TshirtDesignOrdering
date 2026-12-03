@@ -7,6 +7,7 @@ from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
 
 from app.schemas.bien_the_san_pham import GIA_TRI_INT_TOI_DA, ThongTinBienTheSanPham
 from app.schemas.thiet_ke import ThongTinBanThietKe
+from app.schemas.tinh_gia import PhiVungIn, SoTienAo
 
 
 class ThongTinGioHang(BaseModel):
@@ -55,6 +56,12 @@ class ThongTinChiTietGioHang(BaseModel):
 class ThongTinDongGioHang(ThongTinChiTietGioHang):
     bien_the: ThongTinBienTheSanPham
     ban_thiet_ke: ThongTinBanThietKe | None
+    don_gia_luc_them: Decimal = Field(ge=0, max_digits=18, decimal_places=2)
+    gia_da_thay_doi: bool
+    thanh_tien: Decimal = Field(ge=0)
+    gia_ao: SoTienAo
+    phi_in: SoTienAo
+    cac_vung_in: list[PhiVungIn] = Field(default_factory=list)
 
 
 class ThongTinGioHangDayDu(BaseModel):
@@ -62,3 +69,5 @@ class ThongTinGioHangDayDu(BaseModel):
 
     gio_hang: ThongTinGioHang | None
     chi_tiet: list[ThongTinDongGioHang]
+    tong_so_luong: int = Field(default=0, ge=0)
+    tien_hang: Decimal = Field(default=Decimal("0.00"), ge=0)

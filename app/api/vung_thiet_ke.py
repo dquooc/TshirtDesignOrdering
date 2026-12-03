@@ -74,6 +74,7 @@ def tao_vung_thiet_ke(
         vung_thiet_ke = VungThietKe(
             ma_san_pham=du_lieu.ma_san_pham,
             vi_tri=du_lieu.vi_tri,
+            gia_in=du_lieu.gia_in,
             toa_do_x=du_lieu.toa_do_x,
             toa_do_y=du_lieu.toa_do_y,
             chieu_rong=du_lieu.chieu_rong,

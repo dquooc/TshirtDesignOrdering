@@ -1,4 +1,4 @@
-from sqlalchemy import Column, DECIMAL, ForeignKey, Integer, UniqueConstraint, text
+from sqlalchemy import CheckConstraint, Column, DECIMAL, ForeignKey, Integer, UniqueConstraint, text
 from sqlalchemy.dialects.mssql import BIT, DATETIME2, NVARCHAR, VARCHAR
 from sqlalchemy.orm import relationship
 
@@ -231,7 +231,10 @@ class HinhAnhSanPham(Base):
 
 class VungThietKe(Base):
     __tablename__ = "VungThietKe"
-    __table_args__ = {"schema": "dbo"}
+    __table_args__ = (
+        CheckConstraint("GiaIn IS NULL OR GiaIn >= 0", name="CK_VungThietKe_GiaIn"),
+        {"schema": "dbo"},
+    )
 
     ma_vung_thiet_ke = Column(
         "MaVungThietKe", Integer, primary_key=True, autoincrement=True
@@ -260,6 +263,8 @@ class VungThietKe(Base):
     anh_phu = Column(
         "AnhPhu", NVARCHAR(500, collation="Vietnamese_CI_AS"), nullable=True
     )
+    # NULL ở vùng cũ nghĩa là quản trị viên chưa thiết lập giá.
+    gia_in = Column("GiaIn", DECIMAL(18, 2), nullable=True)
     ngay_tao = Column(
         "NgayTao", DATETIME2, nullable=False, server_default=text("(sysdatetime())")
     )

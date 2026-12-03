@@ -55,6 +55,8 @@ class MaGiamGia(Base):
 
 
 class DonHang(Base):
+    ly_do_yeu_cau_huy = Column("LyDoYeuCauHuy", NVARCHAR(500), nullable=True)
+
     __tablename__ = "DonHang"
     __table_args__ = (
         UniqueConstraint("MaDon", name="UQ__DonHang__3D89F56956DD3B44"),

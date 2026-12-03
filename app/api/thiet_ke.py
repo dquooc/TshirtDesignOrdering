@@ -11,6 +11,7 @@ from app.db.database import lay_phien_csdl
 from app.models import AnhTaiLen, BanThietKe, ChiTietBanThietKe, NguoiDung, SanPham, VungThietKe
 from app.schemas.thiet_ke import (
     CapNhatBanThietKe,
+    SaoChepBanThietKe,
     CapNhatChiTietBanThietKe,
     ChiTietDayDuBanThietKe,
     TaoBanThietKe,
@@ -19,8 +20,40 @@ from app.schemas.thiet_ke import (
     ThongTinChiTietBanThietKe,
 )
 
+from app.services import thiet_ke as dich_vu_thiet_ke
+
 
 router = APIRouter(prefix="/thiet-ke", tags=["thiet-ke"])
+
+
+@router.post(
+    "/{ma_ban_thiet_ke}/sao-chep", response_model=ChiTietDayDuBanThietKe,
+    status_code=status.HTTP_201_CREATED,
+)
+def sao_chep_ban_thiet_ke(
+    ma_ban_thiet_ke: int,
+    du_lieu: SaoChepBanThietKe,
+    khach_hang: NguoiDung = Depends(yeu_cau_vai_tro("khach_hang")),
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> ChiTietDayDuBanThietKe:
+    """Sao chép cả bản đã đặt hàng thành bản mới có thể chỉnh sửa."""
+    return dich_vu_thiet_ke.sao_chep_ban_thiet_ke(
+        ma_ban_thiet_ke, du_lieu, khach_hang, phien_csdl
+    )
+
+
+def _kiem_tra_vung_cua_san_pham(
+    phien_csdl: Session, ma_vung_thiet_ke: int, ma_san_pham: int,
+) -> None:
+    """Giữ tham chiếu vùng hợp lệ đến khi lưu thành phần."""
+    ma_vung = phien_csdl.scalar(
+        select(VungThietKe.ma_vung_thiet_ke).where(
+            VungThietKe.ma_vung_thiet_ke == ma_vung_thiet_ke,
+            VungThietKe.ma_san_pham == ma_san_pham,
+        ).with_hint(VungThietKe.__table__, "WITH (HOLDLOCK)", dialect_name="mssql")
+    )
+    if ma_vung is None:
+        raise HTTPException(status_code=422, detail="Vùng in không tồn tại hoặc không thuộc sản phẩm")
 
 
 @router.get("/cua-toi", response_model=list[ThongTinBanThietKe])
@@ -135,14 +168,17 @@ def cap_nhat_ban_thiet_ke(
 ) -> ThongTinBanThietKe:
     """Cap nhat thong tin ban thiet ke thuoc khach hang hien tai."""
     try:
+        dich_vu_thiet_ke.khoa_khach_hang(phien_csdl, khach_hang.ma_nguoi_dung)
         ban_thiet_ke = phien_csdl.scalar(
             select(BanThietKe).where(
                 BanThietKe.ma_ban_thiet_ke == ma_ban_thiet_ke,
                 BanThietKe.ma_nguoi_dung == khach_hang.ma_nguoi_dung,
-            )
+            ).with_hint(BanThietKe.__table__, "WITH (UPDLOCK, HOLDLOCK)", dialect_name="mssql")
         )
         if ban_thiet_ke is None:
             raise HTTPException(status_code=404, detail="Không tìm thấy bản thiết kế")
+
+        dich_vu_thiet_ke.kiem_tra_duoc_sua(phien_csdl, ban_thiet_ke)
 
         du_lieu_cap_nhat = du_lieu.model_dump(exclude_unset=True)
         if not du_lieu_cap_nhat:
@@ -155,6 +191,9 @@ def cap_nhat_ban_thiet_ke(
         phien_csdl.commit()
         phien_csdl.refresh(ban_thiet_ke)
         return ThongTinBanThietKe.model_validate(ban_thiet_ke)
+    except HTTPException:
+        phien_csdl.rollback()
+        raise
     except SQLAlchemyError as loi:
         phien_csdl.rollback()
         raise HTTPException(
@@ -175,6 +214,7 @@ def xoa_chi_tiet_ban_thiet_ke(
 ) -> Response:
     """Xoa mot thanh phan thuoc ban thiet ke cua khach hang hien tai."""
     try:
+        dich_vu_thiet_ke.khoa_khach_hang(phien_csdl, khach_hang.ma_nguoi_dung)
         ket_qua = phien_csdl.execute(
             select(ChiTietBanThietKe, BanThietKe)
             .join(BanThietKe, ChiTietBanThietKe.ma_ban_thiet_ke == BanThietKe.ma_ban_thiet_ke)
@@ -182,14 +222,19 @@ def xoa_chi_tiet_ban_thiet_ke(
                 ChiTietBanThietKe.ma_chi_tiet == ma_chi_tiet,
                 BanThietKe.ma_nguoi_dung == khach_hang.ma_nguoi_dung,
             )
+            .with_hint(BanThietKe.__table__, "WITH (UPDLOCK, HOLDLOCK)", dialect_name="mssql")
         ).first()
         if ket_qua is None:
             raise HTTPException(status_code=404, detail="Không tìm thấy thành phần thiết kế")
         chi_tiet, ban_thiet_ke = ket_qua
+        dich_vu_thiet_ke.kiem_tra_duoc_sua(phien_csdl, ban_thiet_ke)
 
         phien_csdl.delete(chi_tiet)
         ban_thiet_ke.ngay_cap_nhat = func.sysdatetime()
         phien_csdl.commit()
+    except HTTPException:
+        phien_csdl.rollback()
+        raise
     except SQLAlchemyError as loi:
         phien_csdl.rollback()
         if isinstance(loi, IntegrityError) and "(547)" in str(loi.orig):
@@ -214,6 +259,7 @@ def cap_nhat_chi_tiet_ban_thiet_ke(
 ) -> ThongTinChiTietBanThietKe:
     """Cap nhat thanh phan thuoc ban thiet ke cua khach hang hien tai."""
     try:
+        dich_vu_thiet_ke.khoa_khach_hang(phien_csdl, khach_hang.ma_nguoi_dung)
         ket_qua = phien_csdl.execute(
             select(ChiTietBanThietKe, BanThietKe)
             .join(BanThietKe, ChiTietBanThietKe.ma_ban_thiet_ke == BanThietKe.ma_ban_thiet_ke)
@@ -221,10 +267,12 @@ def cap_nhat_chi_tiet_ban_thiet_ke(
                 ChiTietBanThietKe.ma_chi_tiet == ma_chi_tiet,
                 BanThietKe.ma_nguoi_dung == khach_hang.ma_nguoi_dung,
             )
+            .with_hint(BanThietKe.__table__, "WITH (UPDLOCK, HOLDLOCK)", dialect_name="mssql")
         ).first()
         if ket_qua is None:
             raise HTTPException(status_code=404, detail="Không tìm thấy thành phần thiết kế")
         chi_tiet, ban_thiet_ke = ket_qua
+        dich_vu_thiet_ke.kiem_tra_duoc_sua(phien_csdl, ban_thiet_ke)
 
         du_lieu_cap_nhat = du_lieu.model_dump(exclude_unset=True)
         if not du_lieu_cap_nhat:
@@ -242,6 +290,10 @@ def cap_nhat_chi_tiet_ban_thiet_ke(
             raise HTTPException(
                 status_code=422, detail="Dữ liệu thành phần sau cập nhật không hợp lệ"
             ) from loi
+
+        _kiem_tra_vung_cua_san_pham(
+            phien_csdl, thanh_phan.ma_vung_thiet_ke, ban_thiet_ke.ma_san_pham
+        )
 
         if thanh_phan.loai_thanh_phan in ("chu", "bieu_tuong"):
             if thanh_phan.noi_dung is None or not thanh_phan.noi_dung.strip():
@@ -274,6 +326,9 @@ def cap_nhat_chi_tiet_ban_thiet_ke(
         phien_csdl.commit()
         phien_csdl.refresh(chi_tiet)
         return ThongTinChiTietBanThietKe.model_validate(chi_tiet)
+    except HTTPException:
+        phien_csdl.rollback()
+        raise
     except SQLAlchemyError as loi:
         phien_csdl.rollback()
         raise HTTPException(
@@ -295,14 +350,17 @@ def tao_chi_tiet_ban_thiet_ke(
 ) -> ThongTinChiTietBanThietKe:
     """Them thanh phan vao ban thiet ke thuoc khach hang dang dang nhap."""
     try:
+        dich_vu_thiet_ke.khoa_khach_hang(phien_csdl, khach_hang.ma_nguoi_dung)
         ban_thiet_ke = phien_csdl.scalar(
             select(BanThietKe).where(
                 BanThietKe.ma_ban_thiet_ke == ma_ban_thiet_ke,
                 BanThietKe.ma_nguoi_dung == khach_hang.ma_nguoi_dung,
-            )
+            ).with_hint(BanThietKe.__table__, "WITH (UPDLOCK, HOLDLOCK)", dialect_name="mssql")
         )
         if ban_thiet_ke is None:
             raise HTTPException(status_code=404, detail="Không tìm thấy bản thiết kế")
+
+        dich_vu_thiet_ke.kiem_tra_duoc_sua(phien_csdl, ban_thiet_ke)
 
         if du_lieu.loai_thanh_phan in ("chu", "bieu_tuong"):
             if du_lieu.noi_dung is None or not du_lieu.noi_dung.strip():
@@ -328,11 +386,9 @@ def tao_chi_tiet_ban_thiet_ke(
             if kich_thuoc is not None and kich_thuoc <= 0:
                 raise HTTPException(status_code=422, detail="Chiều rộng và chiều cao phải lớn hơn 0")
 
-        # Doc cac vung cua san pham; chua kiem tra bao trong vung vi chua co
-        # quy uoc he toa do, don vi va anh xa mat thiet ke sang vi tri vung.
-        phien_csdl.scalars(
-            select(VungThietKe).where(VungThietKe.ma_san_pham == ban_thiet_ke.ma_san_pham)
-        ).all()
+        _kiem_tra_vung_cua_san_pham(
+            phien_csdl, du_lieu.ma_vung_thiet_ke, ban_thiet_ke.ma_san_pham
+        )
 
         chi_tiet = ChiTietBanThietKe(
             ma_ban_thiet_ke=ban_thiet_ke.ma_ban_thiet_ke,
@@ -344,6 +400,9 @@ def tao_chi_tiet_ban_thiet_ke(
         phien_csdl.refresh(chi_tiet)
         thong_tin = ThongTinChiTietBanThietKe.model_validate(chi_tiet)
         phien_csdl.commit()
+    except HTTPException:
+        phien_csdl.rollback()
+        raise
     except SQLAlchemyError as loi:
         phien_csdl.rollback()
         raise HTTPException(

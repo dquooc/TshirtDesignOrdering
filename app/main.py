@@ -3,6 +3,8 @@ from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
+from app.api.anh_tai_len import router as router_anh_tai_len
+from app.api.thong_ke import router as router_thong_ke
 from app.api.admin import router as router_quan_tri
 from app.api.auth import router as auth_router
 from app.api.bien_the_san_pham import router as router_bien_the
@@ -54,3 +56,7 @@ app.include_router(router_vung_thiet_ke)
 app.include_router(router_thiet_ke)
 app.include_router(router_gio_hang)
 app.include_router(router_don_hang)
+
+app.include_router(router_anh_tai_len)
+
+app.include_router(router_thong_ke)

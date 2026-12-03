@@ -65,6 +65,12 @@ class CapNhatBanThietKe(BaseModel):
         return gia_tri
 
 
+class SaoChepBanThietKe(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    ten_ban_thiet_ke: TenBanThietKe | None = None
+
+
 class ThongTinBanThietKe(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
@@ -83,6 +89,7 @@ class ThongTinBanThietKe(BaseModel):
 class TaoChiTietBanThietKe(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
+    ma_vung_thiet_ke: int = Field(gt=0, le=GIA_TRI_INT_TOI_DA)
     ma_anh_tai_len: SoNguyenSQLServer | None = None
     loai_thanh_phan: LoaiThanhPhan
     noi_dung: str | None = None
@@ -101,6 +108,7 @@ class TaoChiTietBanThietKe(BaseModel):
 class CapNhatChiTietBanThietKe(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
+    ma_vung_thiet_ke: int | None = Field(default=None, gt=0, le=GIA_TRI_INT_TOI_DA)
     ma_anh_tai_len: SoNguyenSQLServer | None = None
     loai_thanh_phan: LoaiThanhPhan | None = None
     noi_dung: str | None = None
@@ -116,7 +124,7 @@ class CapNhatChiTietBanThietKe(BaseModel):
     thu_tu_lop: SoNguyenSQLServer | None = None
 
     @field_validator(
-        "loai_thanh_phan", "mat_thiet_ke", "toa_do_x", "toa_do_y", "goc_xoay", "thu_tu_lop"
+        "ma_vung_thiet_ke", "loai_thanh_phan", "mat_thiet_ke", "toa_do_x", "toa_do_y", "goc_xoay", "thu_tu_lop"
     )
     @classmethod
     def khong_cho_phep_null(
@@ -131,6 +139,7 @@ class ThongTinChiTietBanThietKe(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
     ma_chi_tiet: int
+    ma_vung_thiet_ke: int | None
     ma_ban_thiet_ke: int
     ma_anh_tai_len: int | None
     loai_thanh_phan: str

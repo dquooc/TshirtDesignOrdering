@@ -15,6 +15,7 @@ ViTriVungThietKe = Literal[
 ]
 ToaDoVungThietKe = Annotated[Decimal, Field(max_digits=10, decimal_places=2)]
 KichThuocVungThietKe = Annotated[Decimal, Field(gt=0, max_digits=10, decimal_places=2)]
+GiaInVungThietKe = Annotated[Decimal, Field(ge=0, max_digits=18, decimal_places=2)]
 AnhPhuVungThietKe = Annotated[
     str,
     Field(max_length=500),
@@ -27,6 +28,7 @@ class TaoVungThietKe(BaseModel):
 
     ma_san_pham: int = Field(gt=0, le=GIA_TRI_INT_TOI_DA)
     vi_tri: ViTriVungThietKe
+    gia_in: GiaInVungThietKe
     toa_do_x: ToaDoVungThietKe = Decimal("0")
     toa_do_y: ToaDoVungThietKe = Decimal("0")
     chieu_rong: KichThuocVungThietKe
@@ -38,13 +40,14 @@ class CapNhatVungThietKe(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     vi_tri: ViTriVungThietKe | None = None
+    gia_in: GiaInVungThietKe | None = None
     toa_do_x: ToaDoVungThietKe | None = None
     toa_do_y: ToaDoVungThietKe | None = None
     chieu_rong: KichThuocVungThietKe | None = None
     chieu_cao: KichThuocVungThietKe | None = None
     anh_phu: AnhPhuVungThietKe | None = None
 
-    @field_validator("vi_tri", "toa_do_x", "toa_do_y", "chieu_rong", "chieu_cao")
+    @field_validator("vi_tri", "gia_in", "toa_do_x", "toa_do_y", "chieu_rong", "chieu_cao")
     @classmethod
     def khong_cho_phep_null(cls, gia_tri: str | Decimal | None) -> str | Decimal:
         if gia_tri is None:
@@ -58,6 +61,7 @@ class ThongTinVungThietKe(BaseModel):
     ma_vung_thiet_ke: int
     ma_san_pham: int
     vi_tri: str
+    gia_in: GiaInVungThietKe | None
     toa_do_x: Decimal
     toa_do_y: Decimal
     chieu_rong: Decimal

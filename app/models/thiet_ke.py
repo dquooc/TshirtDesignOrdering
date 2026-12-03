@@ -1,4 +1,4 @@
-from sqlalchemy import Column, DECIMAL, ForeignKey, Integer, text
+from sqlalchemy import CheckConstraint, Column, DECIMAL, ForeignKey, Integer, text
 from sqlalchemy.dialects.mssql import BIT, DATETIME2, NVARCHAR, VARCHAR
 from sqlalchemy.orm import relationship
 
@@ -7,7 +7,10 @@ from app.db.database import Base
 
 class BanThietKe(Base):
     __tablename__ = "BanThietKe"
-    __table_args__ = {"schema": "dbo"}
+    __table_args__ = (
+        CheckConstraint("DuLieuSanXuat IS NULL OR ISJSON(DuLieuSanXuat) = 1", name="CK_BanThietKe_DuLieuSanXuat"),
+        {"schema": "dbo"},
+    )
 
     ma_ban_thiet_ke = Column(
         "MaBanThietKe", Integer, primary_key=True, autoincrement=True
@@ -39,6 +42,7 @@ class BanThietKe(Base):
         "AnhXemTruoc", NVARCHAR(500, collation="Vietnamese_CI_AS"), nullable=True
     )
     da_luu = Column("DaLuu", BIT, nullable=False, server_default=text("((1))"))
+    du_lieu_san_xuat = Column("DuLieuSanXuat", NVARCHAR(None), nullable=True)
     ngay_tao = Column(
         "NgayTao", DATETIME2, nullable=False, server_default=text("(sysdatetime())")
     )
@@ -67,6 +71,11 @@ class ChiTietBanThietKe(Base):
     __table_args__ = {"schema": "dbo"}
 
     ma_chi_tiet = Column("MaChiTiet", Integer, primary_key=True, autoincrement=True)
+    ma_vung_thiet_ke = Column(
+        "MaVungThietKe", Integer,
+        ForeignKey("dbo.VungThietKe.MaVungThietKe", name="FK_ChiTietBanThietKe_VungThietKe"),
+        nullable=True,
+    )
     ma_ban_thiet_ke = Column(
         "MaBanThietKe",
         Integer,
