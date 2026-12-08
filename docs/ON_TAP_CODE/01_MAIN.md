@@ -567,4 +567,4 @@ Sau khi tự trả lời, đối chiếu phần3 về bí danh, phần4 về app
 
 Tài liệu soạn từ việc đọc source, không import/chạy ứng dụng, không gọi API hoặc truy vấn database, không đọc .env, không chạy test. Ví dụ JSON chỉ minh họa cấu trúc, không phải phản hồi đã đo khi chạy. Không sửa code dự án.
 
-Dừng tại đây; chưa tạo các bài tiếp theo. Khi người học yêu cầu mới phân tích app/db/database.py trong 02_DATABASE.md.
+Theo yêu cầu mở rộng toàn bộ lộ trình sau đó, các bài còn lại đã được xuất. Tiếp tục với [02_DATABASE.md](02_DATABASE.md) hoặc chọn file tại [lộ trình đầy đủ](00_LO_TRINH.md). Nội dung phân tích main.py ở trên được giữ nguyên.

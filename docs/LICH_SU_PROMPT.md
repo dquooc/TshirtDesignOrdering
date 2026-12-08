@@ -2704,3 +2704,10 @@ Người dùng yêu cầu lưu bài học thành Markdown trong docs/ON_TAP, tr�
 ## Đổi sang ôn trực tiếp từng file source — 09/12/2026
 
 Người dùng đổi phương pháp: đọc từng file từ đầu tới cuối, giải thích import/biến/hàm/tham số/cú pháp/luồng gọi/bảng/lỗi/lý do và hậu quả sửa sai, ưu tiên hiểu code; API cần method/endpoint/Schema/Depends/quyền/transaction. Đã tạo docs/ON_TAP_CODE/00_LO_TRINH.md đối chiếu57file Python Backend hiện có, bổ sung Models/Schemas/Services hỗ trợ ảnh-vùng/API chẩn đoán và file khởi tạo gói. Chỉ tạo bài đầu 01_MAIN.md: phân tích đủ62dòng app/main.py,16router,app,handler và hai comprehension, phản hồi422, trường hợp không có endpoint/transaction, Mermaid và vấn đáp. Giữ docs/ON_TAP cũ; các bài tiếp theo chờ yêu cầu. Rà UTF-8/Markdown và khối code trích khớp source, không import/chạy ứng dụng, không đọc .env hoặc thay database/source, không chạy test/commit/push.
+
+
+## Yêu cầu xuất toàn bộ lộ trình ôn source — 09/12/2026
+
+Người dùng yêu cầu: “full lộ trình luôn đi”, tiếp nối phương pháp đọc từng file từ đầu đến cuối trong docs/ON_TAP_CODE. Hiểu là cho phép soạn toàn bộ các bài đã liệt kê thay vì chỉ dừng ở main.py.
+
+Đã bổ sung 56 bài Markdown, hoàn tất 57 bài cho 57 file Python Backend hiện có; cập nhật mục lục có liên kết đầy đủ và phần chỉ dẫn tiếp tục ở bài main.py. Nội dung bám source, chia code nhỏ có đường dẫn/số dòng, giải thích cú pháp/luồng gọi/quyền/Schema/Model/giao dịch/lỗi, sơ đồ và câu hỏi vấn đáp. Các ví dụ suy luận được ghi rõ chưa thực thi. Không sửa source/database hoặc đọc .env, không chạy test, không commit/push; giữ tài liệu cũ. Chưa xuất bài riêng cho từng file Frontend/SQL.

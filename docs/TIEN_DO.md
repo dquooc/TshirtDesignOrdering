@@ -1147,3 +1147,11 @@ Người dùng yêu cầu lưu bài học thành Markdown trong docs/ON_TAP, tr�
 ## Đổi sang ôn trực tiếp từng file source — 09/12/2026
 
 Người dùng đổi phương pháp: đọc từng file từ đầu tới cuối, giải thích import/biến/hàm/tham số/cú pháp/luồng gọi/bảng/lỗi/lý do và hậu quả sửa sai, ưu tiên hiểu code; API cần method/endpoint/Schema/Depends/quyền/transaction. Đã tạo docs/ON_TAP_CODE/00_LO_TRINH.md đối chiếu57file Python Backend hiện có, bổ sung Models/Schemas/Services hỗ trợ ảnh-vùng/API chẩn đoán và file khởi tạo gói. Chỉ tạo bài đầu 01_MAIN.md: phân tích đủ62dòng app/main.py,16router,app,handler và hai comprehension, phản hồi422, trường hợp không có endpoint/transaction, Mermaid và vấn đáp. Giữ docs/ON_TAP cũ; các bài tiếp theo chờ yêu cầu. Rà UTF-8/Markdown và khối code trích khớp source, không import/chạy ứng dụng, không đọc .env hoặc thay database/source, không chạy test/commit/push.
+
+
+## Xuất đầy đủ lộ trình ôn trực tiếp Backend — 09/12/2026
+
+- Theo yêu cầu “full lộ trình luôn đi”, bổ sung 56 bài còn lại trong docs/ON_TAP_CODE. Tổng cộng 57 bài tương ứng 57 file Python Backend trong app, cộng 00_LO_TRINH.md; cập nhật toàn bộ liên kết/trạng thái và chỉ dẫn cuối bài main.py. Giữ tài liệu ôn tập cũ.
+- Mỗi bài đi theo source từ đầu đến cuối: trích nguyên code kèm số dòng, import/biến/tham số/đầu ra, lời gọi/nơi sử dụng, Model/Schema, điều kiện/lỗi, Session và hỏi đáp. Có Mermaid, tình huống đầu vào/đầu ra theo source, vấn đáp cuối bài; file khởi tạo rỗng được ghi đúng không có nghiệp vụ.
+- Nội dung phân biệt kiểm quyền cấp router, hàm lồng và dependency, flush/commit/rollback, giá tính lại so với giá lưu trên đơn, bảo toàn sản xuất và phần giao vùng cắt. Các giới hạn hiện có được ghi rõ, không mô tả như tính năng đã chạy thành công.
+- Chỉ đọc source và ghi tài liệu UTF-8; rà khối trích, phạm vi dòng và liên kết tài liệu. Không đọc .env, không import/chạy ứng dụng hoặc truy vấn DB, không chạy test, không sửa source, không commit/push. Phạm vi bài riêng là Backend Python; chưa soạn từng file Frontend hoặc SQL.
