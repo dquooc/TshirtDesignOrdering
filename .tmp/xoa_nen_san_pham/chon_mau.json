@@ -1,0 +1,1 @@
+{"expression":"document.querySelector('[data-mau=\"7\"]').click(); window.luotVeMau","awaitPromise":true,"returnByValue":true}

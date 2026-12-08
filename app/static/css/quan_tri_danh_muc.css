@@ -1,0 +1,28 @@
+.dm-tab { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 24px; }
+.dm-tab button { padding: 12px 24px; background: transparent; border: 1px solid #E3E5E1; border-radius: 8px; color: #60605D; font-size: 13px; }
+.dm-tab button[aria-selected="true"] { background: #0F0F0F; color: #7CFF4F; border-color: #0F0F0F; font-weight: 600; }
+.dm-bo-loc { align-items: end; flex-wrap: wrap; }
+.dm-bo-loc > div { width: min(100%, 440px); }
+.dm-bo-loc > .dm-loc-trang-thai { width: 180px; }
+.dm-trang-thai-an { background: #EEEEEA; color: #60605D; }
+.dm-bo-loc label { display: block; margin-bottom: 8px; font-size: 12px; color: #60605D; }
+.dm-bo-loc .o-nhap { min-height: 40px; padding: 8px 12px; font-size: 13px; }
+.dm-ghi-chu { padding: 0 24px 24px; font-size: 12px; color: #60605D; }
+.dm-phan-trang { border-top: 1px solid #E3E5E1; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 12px; }
+.dm-phan-trang > div { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.dm-phan-trang .o-nhap { width: 72px; min-height: 36px; padding: 8px; font-size: 12px; }
+.dm-phan-trang .nut, .dm-tac-vu .nut { min-height: 32px; padding: 8px 12px; font-size: 12px; }
+.dm-tac-vu { display: flex; gap: 8px; }
+.qt-vung-danh-sach .dm-van-ban { min-width: 180px; max-width: 360px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.dm-mau { display: inline-flex; align-items: center; gap: 12px; }
+.dm-o-mau { width: 32px; height: 32px; border: 1px solid #B8B8B2; border-radius: 8px; flex-shrink: 0; }
+.dm-mau-nhap { margin: 8px 0; color: #60605D; font-size: 12px; }
+#dm-hop-sua { width: min(600px, calc(100% - 32px)); }
+#dm-cac-truong .truong { margin: 24px 0; }
+#dm-cac-truong label { font-size: 13px; }
+#dm-cac-truong textarea { min-height: 100px; resize: vertical; }
+#dm-cac-truong small { font-size: 12px; color: #60605D; }
+#dm-loi-sua, #dm-loi-an { color: #B91C1C; font-size: 13px; margin-top: 16px; }
+#dm-mo-ta-an { overflow-wrap: anywhere; }
+.dm-loi-nhac { color: #60605D; font-size: 13px; margin-top: 16px; }
+@media (max-width: 600px) { .dm-tab button { flex: 1; padding: 12px; } .dm-ghi-chu { padding-inline: 16px; } .dm-bo-loc { align-items: stretch; } .dm-bo-loc > div, .dm-bo-loc > .dm-loc-trang-thai { width: 100%; } .dm-phan-trang { padding-inline: 16px; } }

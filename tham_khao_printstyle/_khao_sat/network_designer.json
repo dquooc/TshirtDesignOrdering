@@ -1,0 +1,146 @@
+[
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/index.php?product=71&parent=170",
+    "status": 200,
+    "loai": "document",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/css/cache_all_files.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/themes/default/fonts/flaticon.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/themes/default/css/style.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/photo.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-f1f485b5150458359966526268111069982.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/js/cache_all_files.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/javascript"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/fontawesome-webfont.woff?v=4.1.0",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/font-woff"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/glyphicons-regular.woff",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/font-woff"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-bg_flat_75_ffffff_40x100.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-icons_454545_256x240.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/glyphicons-halflings-regular.woff",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/font-woff"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-icons_888888_256x240.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/Case/ao/dg-designer-4dcf4354146237658447896726710021304.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=prices",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=colors",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/platform.php",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=fonts",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=prices",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=categories",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-b0bef4c9150458172415643518310033228.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6f0ca672150458173319702160510429470.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/data/fonts/hieu.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/data/fonts/mau.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  }
+]

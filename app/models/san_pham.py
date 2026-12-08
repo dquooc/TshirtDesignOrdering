@@ -186,7 +186,10 @@ class BienTheSanPham(Base):
 
 class HinhAnhSanPham(Base):
     __tablename__ = "HinhAnhSanPham"
-    __table_args__ = {"schema": "dbo"}
+    __table_args__ = (
+        CheckConstraint("LoaiAnh IN ('mat_truoc', 'mat_sau', 'tay_trai', 'tay_phai', 'ben_hong', 'chi_tiet', 'khac')", name="CK_HinhAnhSanPham_LoaiAnh"),
+        {"schema": "dbo"},
+    )
 
     ma_hinh_anh = Column("MaHinhAnh", Integer, primary_key=True, autoincrement=True)
     ma_san_pham = Column(
@@ -233,6 +236,7 @@ class VungThietKe(Base):
     __tablename__ = "VungThietKe"
     __table_args__ = (
         CheckConstraint("GiaIn IS NULL OR GiaIn >= 0", name="CK_VungThietKe_GiaIn"),
+        CheckConstraint("ViTri IN ('mat_truoc', 'mat_sau', 'nguc_trai', 'nguc_phai', 'tay_trai', 'tay_phai')", name="CK_VungThietKe_ViTri"),
         {"schema": "dbo"},
     )
 

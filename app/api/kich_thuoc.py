@@ -40,6 +40,26 @@ def lay_danh_sach_kich_thuoc(
         ) from loi
 
 
+@router.get(
+    "/quan-tri/danh-sach",
+    response_model=list[ThongTinKichThuoc],
+    dependencies=[Depends(yeu_cau_vai_tro("quan_tri"))],
+)
+def lay_tat_ca_kich_thuoc_cho_quan_tri(
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Sequence[KichThuoc]:
+    """Đọc toàn bộ kích thước, gồm cả mục đã ẩn, chỉ dành cho quản trị."""
+    try:
+        return phien_csdl.execute(
+            select(KichThuoc).order_by(KichThuoc.ma_kich_thuoc.asc())
+        ).scalars().all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Không thể đọc toàn bộ danh sách kích thước",
+        ) from loi
+
+
 @router.post(
     "",
     response_model=ThongTinKichThuoc,

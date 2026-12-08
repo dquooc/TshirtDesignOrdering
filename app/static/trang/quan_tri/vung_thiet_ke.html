@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Hình ảnh và vùng thiết kế · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css">
+    <link rel="stylesheet" href="/css/quan_tri.css">
+    <link rel="stylesheet" href="/css/quan_tri_vung_thiet_ke.css">
+    <link rel="stylesheet" href="/css/quan_tri_tai_anh.css">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/quan_tri_vung_thiet_ke.js"></script>
+</head>
+<body class="trang-quan-tri" data-trang-quan-tri="vung-thiet-ke" data-vai-tro="quan_tri">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <div id="qt-cho" class="qt-cho" role="status">Đang xác thực quyền truy cập…</div>
+    <div id="qt-khung" class="qt-bo-cuc" hidden>
+        <aside id="qt-sidebar" class="qt-sidebar" data-qt-sidebar aria-label="Điều hướng quản trị"></aside>
+        <button id="qt-nen-menu" class="qt-nen-menu" type="button" aria-label="Đóng menu" hidden></button>
+        <div id="qt-noi-dung" class="qt-noi-dung">
+            <header class="qt-header" data-qt-header></header>
+            <main id="noi-dung" class="qt-main" tabindex="-1">
+                <div class="qt-dau-trang"><div><p class="qt-duong-dan">Không gian quản trị</p><h1>Hình ảnh & vùng in</h1><p class="qt-chu-phu">Cấu hình áo thật, vùng thiết kế và phí in theo từng vị trí.</p></div><button id="vi-lam-moi" class="nut nut-vien" type="button" disabled>Làm mới dữ liệu</button></div>
+                <p id="vi-thong-diep" class="qt-thong-diep" role="status"></p>
+                <section class="vi-chon-san-pham" aria-label="Chọn sản phẩm">
+                    <div class="truong"><label for="vi-tim-san-pham">Tìm tên hoặc mã sản phẩm</label><input id="vi-tim-san-pham" type="search" class="o-nhap" autocomplete="off"></div>
+                    <div class="truong"><label for="vi-san-pham">Sản phẩm cần cấu hình</label><select id="vi-san-pham" class="o-nhap" disabled><option value="">Chọn sản phẩm</option></select></div>
+                </section>
+                <p id="vi-thong-tin-san-pham" class="vi-ghi-chu">Chọn sản phẩm để đọc hình ảnh và vùng in.</p>
+                <div class="vi-tab" role="tablist" aria-label="Cấu hình sản phẩm">
+                    <button id="vi-tab-anh" type="button" role="tab" aria-selected="true" aria-controls="vi-panel-anh">Hình ảnh</button>
+                    <button id="vi-tab-vung" type="button" role="tab" aria-selected="false" aria-controls="vi-panel-vung" tabindex="-1">Vùng thiết kế & giá in</button>
+                </div>
+                <section id="vi-panel-anh" class="qt-cong-viec" role="tabpanel" aria-labelledby="vi-tab-anh">
+                    <div class="qt-dau-danh-sach"><h2>Ảnh sản phẩm</h2><button id="vi-mo-tai-anh" class="nut nut-chinh" type="button" disabled>Tải ảnh từ máy</button><button id="vi-them-anh" class="nut nut-chinh" type="button" disabled>Thêm ảnh</button></div>
+                    <div class="vi-bo-loc"><div><label for="vi-loc-goc">Góc nhìn</label><select id="vi-loc-goc" class="o-nhap"><option value="">Tất cả</option></select></div><div><label for="vi-loc-mau">Màu sắc</label><select id="vi-loc-mau" class="o-nhap"><option value="">Tất cả màu</option><option value="chung">Ảnh chung sản phẩm</option></select></div></div>
+                    <p class="vi-ghi-chu">Tải ảnh từ máy hoặc thêm đường dẫn có sẵn, gắn ảnh với biến thể theo màu/cỡ. Schema ảnh chưa có trạng thái ẩn/khôi phục.</p>
+                    <div id="vi-danh-sach-anh" class="vi-luoi-anh" aria-busy="false"><p>Chưa chọn sản phẩm.</p></div>
+                </section>
+                <section id="vi-panel-vung" class="qt-cong-viec" role="tabpanel" aria-labelledby="vi-tab-vung" hidden>
+                    <div class="qt-dau-danh-sach"><h2>Vùng thiết kế & giá in</h2><button id="vi-them-vung" class="nut nut-chinh" type="button" disabled>Thêm vùng in</button></div>
+                    <p class="vi-ghi-chu">Tọa độ theo pixel ảnh gốc, gốc trái trên; ngực trái/phải thuộc mặt trước. Vùng dùng chung cho sản phẩm, không gắn riêng theo màu. Các ảnh cùng góc cần có bố cục và hệ tọa độ phù hợp.</p>
+                    <div class="vi-bo-loc"><div><label for="vi-goc-xem">Góc nhìn ảnh áo</label><select id="vi-goc-xem" class="o-nhap"></select></div><div><label for="vi-anh-xem">Ảnh áo để đối chiếu</label><select id="vi-anh-xem" class="o-nhap"></select></div></div>
+                    <p id="vi-kich-thuoc-anh" class="vi-ghi-chu" role="status"></p>
+                    <div id="vi-khung-xem" class="vi-khung-xem"><p>Chưa có ảnh áo.</p></div>
+                    <div id="vi-danh-sach-vung" class="qt-vung-danh-sach" tabindex="0" aria-label="Thông số và giá in các vùng"><p>Chưa chọn sản phẩm.</p></div>
+                    <p class="vi-ghi-chu">Giá in hiện tại áp dụng khi báo giá/đặt đơn mới; đơn giá và dữ liệu sản xuất của đơn đã đặt được giữ nguyên. Vùng cũ chưa có giá không được coi là phí 0.</p>
+                </section>
+            </main>
+        </div>
+    </div>
+    <dialog id="vi-hop-tai-anh" aria-labelledby="vi-tieu-de-tai-anh">
+        <form id="vi-form-tai-anh">
+            <h2 id="vi-tieu-de-tai-anh">Tải ảnh sản phẩm</h2>
+            <div id="vi-tai-anh"></div><p id="vi-loi-tai-anh" class="vi-loi" role="alert"></p>
+            <div class="hang"><button id="vi-dong-tai-anh" class="nut nut-vien" type="button">Quay lại</button><button id="vi-gui-tai-anh" class="nut nut-chinh" type="submit">Lưu ảnh đã chọn</button></div>
+        </form>
+    </dialog>
+    <dialog id="vi-hop-anh" aria-labelledby="vi-tieu-de-anh">
+        <form id="vi-form-anh">
+            <h2 id="vi-tieu-de-anh">Thêm ảnh sản phẩm</h2>
+            <div class="truong"><label for="vi-duong-dan">Đường dẫn ảnh</label><input id="vi-duong-dan" class="o-nhap" maxlength="500" required><small>Đường dẫn tệp có sẵn hoặc URL HTTP(S); không gửi mật khẩu/token trong URL.</small></div>
+            <div class="truong"><label for="vi-loai-anh">Góc nhìn / loại ảnh</label><select id="vi-loai-anh" class="o-nhap" required></select></div>
+            <div class="truong"><label for="vi-bien-the">Áp dụng cho biến thể</label><select id="vi-bien-the" class="o-nhap"></select></div>
+            <button id="vi-xem-thu-anh" class="nut nut-vien" type="button">Xem trước ảnh</button>
+            <div id="vi-xem-thu" class="vi-xem-thu" role="status"></div>
+            <p id="vi-loi-anh" class="vi-loi" role="alert"></p>
+            <div class="hang"><button id="vi-dong-anh" class="nut nut-vien" type="button">Quay lại</button><button id="vi-luu-anh" class="nut nut-chinh" type="submit">Lưu ảnh</button></div>
+        </form>
+    </dialog>
+    <dialog id="vi-hop-vung" aria-labelledby="vi-tieu-de-vung">
+        <form id="vi-form-vung">
+            <h2 id="vi-tieu-de-vung">Cấu hình vùng in</h2>
+            <div class="vi-form-vung">
+                <div>
+                    <div id="vi-hinh-hoc">
+                        <div class="truong"><label for="vi-vi-tri">Vị trí in</label><select id="vi-vi-tri" class="o-nhap" required></select></div>
+                        <div class="vi-so-do">
+                            <div class="truong"><label for="vi-x">Tọa độ X (px)</label><input id="vi-x" class="o-nhap" inputmode="decimal" required></div>
+                            <div class="truong"><label for="vi-y">Tọa độ Y (px)</label><input id="vi-y" class="o-nhap" inputmode="decimal" required></div>
+                            <div class="truong"><label for="vi-rong">Chiều rộng (px)</label><input id="vi-rong" class="o-nhap" inputmode="decimal" required></div>
+                            <div class="truong"><label for="vi-cao">Chiều cao (px)</label><input id="vi-cao" class="o-nhap" inputmode="decimal" required></div>
+                        </div>
+                        <!-- Ẩn trường không dùng, giữ ô nhập để bảo toàn giá trị ảnh phụ cũ khi sửa. -->
+                        <div class="truong" hidden><label for="vi-anh-phu">Ảnh phụ của vùng (tùy chọn)</label><input id="vi-anh-phu" class="o-nhap" maxlength="500"><small>Chỉ là ảnh phụ; không dùng thay ảnh nền áo để tính tọa độ.</small></div>
+                    </div>
+                    <div class="truong"><label for="vi-gia-in">Giá in một áo (₫)</label><input id="vi-gia-in" class="o-nhap" inputmode="decimal" required></div>
+                    <p id="vi-ghi-chu-gia" class="vi-ghi-chu"></p>
+                </div>
+                <div id="vi-xem-vung-form">
+                    <label for="vi-anh-form">Ảnh cùng góc để xem trước</label><select id="vi-anh-form" class="o-nhap"></select>
+                    <p id="vi-kich-thuoc-form" class="vi-ghi-chu" role="status"></p>
+                    <div id="vi-khung-form" class="vi-khung-xem"></div>
+                </div>
+            </div>
+            <p id="vi-loi-vung" class="vi-loi" role="alert"></p>
+            <div class="hang"><button id="vi-dong-vung" class="nut nut-vien" type="button">Quay lại</button><button id="vi-luu-vung" class="nut nut-chinh" type="submit">Lưu vùng in</button></div>
+        </form>
+    </dialog>
+    <dialog id="vi-hop-chinh" aria-labelledby="vi-tieu-de-chinh">
+        <h2 id="vi-tieu-de-chinh">Đặt ảnh đại diện</h2><p id="vi-mo-ta-chinh"></p><p class="vi-ghi-chu">Ảnh này trở thành ảnh đại diện duy nhất của sản phẩm; các ảnh khác vẫn được giữ.</p><p id="vi-loi-chinh" class="vi-loi" role="alert"></p>
+        <div class="hang"><button id="vi-dong-chinh" class="nut nut-vien" type="button">Quay lại</button><button id="vi-luu-chinh" class="nut nut-chinh" type="button">Xác nhận</button></div>
+    </dialog>
+    <noscript><p class="qt-cho">Bật JavaScript để xác thực và cấu hình hình ảnh, vùng in.</p></noscript>
+</body>
+</html>

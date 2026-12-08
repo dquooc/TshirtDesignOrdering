@@ -1,0 +1,27 @@
+<div class="modal fade in" id="dg-products" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="false" style="display: block;">
+	<div class="modal-dialog modal-lg">
+		<div class="modal-content">
+			<div class="modal-header">
+				<button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+				<div class="row">							
+					<div class="col-sm-11" id="list-categories"><div class="col-xs-4 col-md-3"><select data-level="1" id="parent-categories-1" class="form-control input-sm" onchange="design.products.changeCategory(this)"><option value="0"> - Select a category - </option><option value="6">Tự thiết kế</option></select></div></div>
+				</div>
+			</div>
+			<div class="modal-body">
+				<div class="row">
+					<!-- list product category -->
+					<div class="product-list col-sm-12"><div data-id="71" class="product-box col-xs-6 col-sm-4 col-md-3"><div class="thumbnail"><img src="assets/images/photo.png" alt="Áo thun cổ tròn" class="img-responsive"> <div class="caption">Áo thun cổ tròn</div></div></div><div data-id="77" class="product-box col-xs-6 col-sm-4 col-md-3"><div class="thumbnail"><img src="https://printstyle.com.vn/wp-content/uploads/2018/08/ao_thun_co_tru-300x300.png" alt="Áo Thun Cổ Trụ" class="img-responsive"> <div class="caption">Áo Thun Cổ Trụ</div></div></div></div>
+					
+					<!-- product detail -->
+					<div class="products-detail col-sm-12">
+						<button type="button" class="btn btn-danger btn-sm" id="close-product-detail">Đóng</button>
+					</div>
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default" data-dismiss="modal">Đóng</button>
+				<button type="button" class="btn btn-primary" id="loading-change-product" data-loading-text="Đang tải..." onclick="design.products.changeDesign(this)">Thay đổi sản phẩm</button>
+			</div>
+		</div>
+	</div>
+</div>

@@ -1,11 +1,8 @@
 """Ảnh riêng của khách hàng, dùng lại bảng AnhTaiLen."""
-from io import BytesIO
 from pathlib import Path
 from uuid import uuid4
-import warnings
 
 from fastapi import APIRouter, Depends, File, HTTPException, Response, UploadFile
-from PIL import Image, UnidentifiedImageError
 from sqlalchemy import or_, select
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
@@ -15,11 +12,11 @@ from app.db.database import lay_phien_csdl
 from app.models import AnhTaiLen, BanThietKe, ChiTietBanThietKe, NguoiDung
 from app.schemas.anh_tai_len import ThongTinAnhTaiLen
 from app.services.thiet_ke import khoa_khach_hang
+from app.services.tep_anh import chuan_hoa_tep_anh
 
 router = APIRouter(prefix="/anh-tai-len", tags=["anh-tai-len"])
 GOC_DU_AN = Path(__file__).resolve().parents[2]
 THU_MUC_ANH = GOC_DU_AN / "uploads" / "khach_hang"
-DUNG_LUONG_TOI_DA = 5 * 1024 * 1024
 
 
 def _lay_anh(phien_csdl: Session, ma_anh: int, khach_hang: NguoiDung) -> AnhTaiLen:
@@ -41,32 +38,7 @@ def tai_anh_len(
     duong_dan = None
     da_tao_tep = False
     try:
-        noi_dung = tep.file.read(DUNG_LUONG_TOI_DA + 1)
-        if len(noi_dung) > DUNG_LUONG_TOI_DA:
-            raise HTTPException(413, "Ảnh tối đa 5MB")
-        duoi = Path(tep.filename or "").suffix.lower()
-        dinh_dang = {".jpg": "JPEG", ".jpeg": "JPEG", ".png": "PNG"}.get(duoi)
-        if dinh_dang is None:
-            raise HTTPException(422, "Chỉ hỗ trợ JPG, JPEG và PNG")
-        try:
-            with warnings.catch_warnings():
-                warnings.simplefilter("error", Image.DecompressionBombWarning)
-                with Image.open(BytesIO(noi_dung)) as anh:
-                    if anh.format != dinh_dang:
-                        raise ValueError("Sai định dạng")
-                    if anh.width * anh.height > 25_000_000:
-                        raise ValueError("Ảnh vượt 25 triệu điểm ảnh")
-                    anh.verify()
-                with Image.open(BytesIO(noi_dung)) as anh:
-                    anh.load()
-                    # Mã hóa lại ảnh để bỏ metadata và nội dung đính kèm ngoài ảnh.
-                    bo_dem = BytesIO()
-                    anh.convert("RGBA" if dinh_dang == "PNG" else "RGB").save(bo_dem, format=dinh_dang)
-                    noi_dung = bo_dem.getvalue()
-        except (UnidentifiedImageError, OSError, ValueError, Image.DecompressionBombError, Image.DecompressionBombWarning) as loi:
-            raise HTTPException(422, "Nội dung ảnh không hợp lệ hoặc kích thước điểm ảnh quá lớn") from loi
-        if len(noi_dung) > DUNG_LUONG_TOI_DA:
-            raise HTTPException(413, "Ảnh sau chuẩn hóa vượt 5MB")
+        noi_dung, dinh_dang, _, _ = chuan_hoa_tep_anh(tep)
         THU_MUC_ANH.mkdir(parents=True, exist_ok=True)
         ten_tep = uuid4().hex + (".png" if dinh_dang == "PNG" else ".jpg")
         duong_dan = THU_MUC_ANH / ten_tep

@@ -40,6 +40,26 @@ def lay_danh_sach_mau_sac(
         ) from loi
 
 
+@router.get(
+    "/quan-tri/danh-sach",
+    response_model=list[ThongTinMauSac],
+    dependencies=[Depends(yeu_cau_vai_tro("quan_tri"))],
+)
+def lay_tat_ca_mau_sac_cho_quan_tri(
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Sequence[MauSac]:
+    """Đọc toàn bộ màu sắc, gồm cả mục đã ẩn, chỉ dành cho quản trị."""
+    try:
+        return phien_csdl.execute(
+            select(MauSac).order_by(MauSac.ma_mau.asc())
+        ).scalars().all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Không thể đọc toàn bộ danh sách màu sắc",
+        ) from loi
+
+
 @router.post(
     "",
     response_model=ThongTinMauSac,

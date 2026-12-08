@@ -1,0 +1,96 @@
+{
+  "design": {
+    "0": {
+      "color": "FCFCFC",
+      "title": "Trắng",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-bbb001ba150475825924988917410043473.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-28659414150484429729452747910863442.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tru/dg-designer-356dc406150459085596703123910726667.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-bf5cd8b2150484429753334587410029647.png','is_product':1,'is_change_color':0}]"
+    },
+    "1": {
+      "color": "000000",
+      "title": "Đen",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-761e6675150475825857994225510182557.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-831b342d150475825813554763910512398.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tru/dg-designer-34f98c7c150459085520257395110487649.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-faacbcd5150475825829123940410116228.png','is_product':1,'is_change_color':0}]"
+    },
+    "2": {
+      "color": "E6E6FA",
+      "title": "Lam",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-3d3d286a150475825987638173810664316.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-48a79bcf150475825982451530210387076.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tru/dg-designer-b4944963150459085521364241010035622.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-414a7497150475825933918520711074689.png','is_product':1,'is_change_color':0}]"
+    },
+    "3": {
+      "color": "D1EAFF",
+      "title": "Thiên Thanh",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-5d2c2cee150475825940962945010972270.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-21567958150475825926493097410413839.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-9bdb8b1f150475826072504862911022997.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-b6f76d7d150475825927449416710311074.png','is_product':1,'is_change_color':0}]"
+    },
+    "4": {
+      "color": "FFFDD0",
+      "title": "Vàng Mơ",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-6ee69d37150475825983988723710248906.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-d8211837150475825960446415910496926.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tru/dg-designer-4110a199150459085537826158810884039.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-8d4112ce150475825920444214911023720.png','is_product':1,'is_change_color':0}]"
+    },
+    "5": {
+      "color": "7FFFD4",
+      "title": "Xanh Ngọc",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-fd45c64e150475826083202083910457018.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-70117ee3150475826025712995310534782.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tru/dg-designer-8133415e150459085635525994110401507.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-fb4c835f150475826099671421210551340.png','is_product':1,'is_change_color':0}]"
+    },
+    "6": {
+      "color": "FF7F50",
+      "title": "Cam",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-9f4b4f2f150475825895307119510841356.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-779efbd2150475825882207349110061263.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tru/dg-designer-52ff52aa150459085485576672410269891.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-5dd3e47415047582585316421921108620.png','is_product':1,'is_change_color':0}]"
+    },
+    "7": {
+      "color": "50C878",
+      "title": "Xanh Chuối",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-2b346a0a150475826086948247710188622.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-9704a4fc150475826092287480910527852.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-3a246af2150475826017034776610408573.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-9bc99c59150475826028531592410406080.png','is_product':1,'is_change_color':0}]"
+    },
+    "8": {
+      "color": "003399",
+      "title": "Xanh Bích",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-13403518150475825918011162310563333.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-66cf2135150475825967955679210797830.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tru/dg-designer-fb875828150459085653782253010824218.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-7bee424d15047582599597564461031453.png','is_product':1,'is_change_color':0}]"
+    },
+    "9": {
+      "color": "FF0000",
+      "title": "Đỏ Tươi",
+      "front": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-da0b1b5b150475825877875881510033922.png','is_product':1,'is_change_color':0}]",
+      "back": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-c70daf24150475825876192178710701766.png','is_product':1,'is_change_color':0}]",
+      "left": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-894a9b94150475825951766772910527052.png','is_product':1,'is_change_color':0}]",
+      "right": "[{'id':'area-design'},{'id':'images-0','width':'500px','height':'500px','top':'0px','left':'0px','zIndex':'auto','img':'http://printstyle.com.vn/tshirtecommerce//uploaded/design/ctrunew/dg-designer-6fae4e79150475825889857042610785994.png','is_product':1,'is_change_color':0}]"
+    }
+  },
+  "area": {
+    "front": "{'width':209,'height':301,'left':'142px','top':'111px','radius':'0px','zIndex':'200'}",
+    "back": "{'width':205,'height':293,'left':'144.5px','top':'63px','radius':'0px','zIndex':''}",
+    "left": "{'width':100,'height':109,'left':'209.313px','top':'106px','radius':'0px','zIndex':''}",
+    "right": "{'width':104,'height':124,'left':'191px','top':'92px','radius':'0px','zIndex':'200'}"
+  },
+  "params": {
+    "front": "{'width':'100','height':'141','lockW':true,'lockH':true,'shape':'square','shapeVal':0}",
+    "back": "{'width':'100','height':'141','lockW':true,'lockH':true,'shape':'square','shapeVal':0}",
+    "left": "{'width':'24.94','height':'27.18','lockW':false,'lockH':false,'shape':'square','shapeVal':0}",
+    "right": "{'width':'10.67','height':'12.72','lockW':false,'lockH':false,'shape':'square','shapeVal':0}"
+  }
+}

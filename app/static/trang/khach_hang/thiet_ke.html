@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<title>TDO · Studio thiết kế áo</title><link rel="stylesheet" href="/css/chung.css"><link rel="stylesheet" href="/css/thiet_ke.css">
+<script src="/libs/fabric.min.js"></script><script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script type="module" src="/js/thiet_ke_nen_tang.js"></script>
+</head><body class="trang-thiet-ke">
+<a class="bo-qua" href="#vung-lam-viec">Đến Canvas</a>
+<header class="thanh-thiet-ke">
+<a class="thuong-hieu" href="/" aria-label="TDO · Trang chủ"><img src="/hinh_anh/logo_lam_net.png" alt="TDO" width="1824" height="862"></a>
+<a class="quay-lai" href="/#dang-ao"><i data-lucide="arrow-left" aria-hidden="true"></i><span>Dáng áo</span></a>
+<div class="ten-thiet-ke"><label class="chi-doc-man-hinh" for="ten-ban">Tên bản thiết kế</label><input id="ten-ban" class="o-nhap" maxlength="200" value="Bản thiết kế của tôi" autocomplete="off"></div>
+<output id="trang-thai-luu" aria-live="polite">Chưa lưu</output>
+<button id="sao-chep" class="nut nut-chinh" type="button" hidden>Thiết kế tiếp từ mẫu này</button>
+<a id="lien-ket-gio" data-gio-hang class="nut nut-phu" href="/trang/khach_hang/gio_hang.html" aria-label="Giỏ hàng"><i data-lucide="shopping-bag" aria-hidden="true"></i><span>Giỏ hàng</span><output id="dem-gio" data-dem-gio aria-live="polite">…</output></a>
+</header>
+<div class="trang-thai-studio"><p id="thong-diep" role="status">Đang khởi tạo Studio…</p><button id="tai-lai" type="button" hidden>Tải lại dữ liệu</button></div>
+<main class="bo-cuc-thiet-ke">
+<nav class="thanh-cong-cu" aria-label="Công cụ thiết kế"><button type="button" class="nut-cong-cu" data-mo-panel="thong-tin" aria-expanded="false" aria-controls="panel-cong-cu"><i data-lucide="info" aria-hidden="true"></i><span>Thông tin sản phẩm</span></button>
+<button type="button" class="nut-cong-cu" data-mo-panel="kich-thuoc" aria-expanded="false" aria-controls="panel-cong-cu"><i data-lucide="ruler" aria-hidden="true"></i><span>Bảng kích thước</span></button>
+<button type="button" class="nut-cong-cu" data-mo-panel="san-pham" aria-expanded="false" aria-controls="panel-cong-cu"><i data-lucide="shirt" aria-hidden="true"></i><span>Chọn sản phẩm</span></button>
+<button type="button" class="nut-cong-cu" id="them-chu" disabled><i data-lucide="type" aria-hidden="true"></i><span>Thêm văn bản</span></button>
+<button type="button" class="nut-cong-cu" data-mo-panel="art" aria-expanded="false" aria-controls="panel-cong-cu"><i data-lucide="shapes" aria-hidden="true"></i><span>Thêm Art</span></button>
+<button type="button" class="nut-cong-cu" data-mo-panel="tai-anh" aria-expanded="false" aria-controls="panel-cong-cu"><i data-lucide="upload" aria-hidden="true"></i><span>Tải ảnh lên</span></button>
+<button type="button" class="nut-cong-cu" disabled title="Chưa hỗ trợ trong phiên bản hiện tại"><i data-lucide="list-ordered" aria-hidden="true"></i><span>Tên và số</span><small>Chưa hỗ trợ</small></button>
+<button type="button" class="nut-cong-cu" data-mo-panel="ban-cua-toi" aria-expanded="false" aria-controls="panel-cong-cu"><i data-lucide="folder-open" aria-hidden="true"></i><span>Thiết kế của tôi</span></button>
+<button type="button" class="nut-cong-cu" disabled title="Chưa hỗ trợ trong phiên bản hiện tại"><i data-lucide="qr-code" aria-hidden="true"></i><span>Thêm QR Code</span><small>Chưa hỗ trợ</small></button>
+<button type="button" class="nut-cong-cu" data-mo-panel="lop" aria-expanded="false" aria-controls="panel-cong-cu"><i data-lucide="layers" aria-hidden="true"></i><span>Quản lý lớp</span></button>
+</nav>
+<section id="vung-lam-viec" class="vung-lam-viec" aria-label="Canvas thiết kế áo" tabindex="-1">
+<div class="thanh-canvas" role="toolbar" aria-label="Thao tác Canvas"><button id="undo" type="button" class="nut-tren" title="Hoàn tác (Ctrl+Z)" disabled><i data-lucide="undo-2" aria-hidden="true"></i><span>Hoàn tác</span></button><button id="redo" type="button" class="nut-tren" title="Làm lại (Ctrl+Shift+Z / Ctrl+Y)" disabled><i data-lucide="redo-2" aria-hidden="true"></i><span>Làm lại</span></button><button id="luu" type="button" class="nut-tren" title="Lưu thiết kế" disabled><i data-lucide="save" aria-hidden="true"></i><span>Lưu thiết kế</span></button><button id="xem-truoc" type="button" class="nut-tren" title="Xem trước" disabled><i data-lucide="eye" aria-hidden="true"></i><span>Xem trước</span></button><button id="chon-tat-ca" type="button" class="nut-tren" title="Chọn tất cả lớp của mặt đang xem" disabled><i data-lucide="scan" aria-hidden="true"></i><span>Chọn tất cả</span></button><div class="thu-phong"><button id="thu-nho" class="nut-tren" type="button" title="Thu nhỏ" aria-label="Thu nhỏ" disabled><i data-lucide="minus"></i></button><output id="ti-le-canvas">—</output><button id="phong-to" class="nut-tren" type="button" title="Phóng to" aria-label="Phóng to" disabled><i data-lucide="plus"></i></button><button id="can-giua" class="nut-tren" type="button" title="Vừa khung" aria-label="Vừa khung" disabled><i data-lucide="maximize"></i></button></div></div>
+<div class="thong-tin-canvas"><h1 id="ten-goc-nhin">Mặt trước</h1><p id="thong-tin-anh">Chưa chọn sản phẩm</p></div>
+<div class="san-khau">            <div class="khung-canvas" data-khung-canvas>
+                <canvas id="canvas-ao" width="600" height="500" aria-label="Xem trước ảnh áo và vùng in của góc nhìn đã chọn">Trình duyệt cần hỗ trợ Canvas.</canvas>
+                <div id="trang-thai-canvas" class="trong-canvas" role="status"><i data-lucide="shirt" aria-hidden="true"></i><h3 id="tieu-de-canvas">Bắt đầu từ chiếc áo của bạn</h3><p id="mo-ta-canvas">Mở Chọn sản phẩm ở thanh bên trái để bắt đầu.</p></div>
+            </div>
+<div class="thanh-doc" role="toolbar" aria-label="Thao tác đối tượng"><button type="button" data-lop="giua-ngang" title="Căn giữa ngang" aria-label="Căn giữa ngang" disabled><i data-lucide="align-horizontal-justify-center" aria-hidden="true"></i></button><button type="button" data-lop="giua-doc" title="Căn giữa dọc" aria-label="Căn giữa dọc" disabled><i data-lucide="align-vertical-justify-center" aria-hidden="true"></i></button><button type="button" data-lop="len" title="Lên 1 px" aria-label="Lên 1 px" disabled><i data-lucide="arrow-up" aria-hidden="true"></i></button><button type="button" data-lop="xuong" title="Xuống 1 px" aria-label="Xuống 1 px" disabled><i data-lucide="arrow-down" aria-hidden="true"></i></button><button type="button" data-lop="trai" title="Trái 1 px" aria-label="Trái 1 px" disabled><i data-lucide="arrow-left" aria-hidden="true"></i></button><button type="button" data-lop="phai" title="Phải 1 px" aria-label="Phải 1 px" disabled><i data-lucide="arrow-right" aria-hidden="true"></i></button><button type="button" data-lop="truoc" title="Lớp lên trước" aria-label="Lớp lên trước" disabled><i data-lucide="bring-to-front" aria-hidden="true"></i></button><button type="button" data-lop="sau" title="Lớp xuống sau" aria-label="Lớp xuống sau" disabled><i data-lucide="send-to-back" aria-hidden="true"></i></button><button type="button" data-lop="xoay" title="Xoay thêm 15°" aria-label="Xoay thêm 15°" disabled><i data-lucide="rotate-cw" aria-hidden="true"></i></button><button type="button" data-lop="dat-lai-goc" title="Đặt góc về 0°" aria-label="Đặt góc về 0°" disabled><i data-lucide="rotate-ccw" aria-hidden="true"></i></button><button type="button" data-lop="nhan" title="Nhân bản" aria-label="Nhân bản" disabled><i data-lucide="copy" aria-hidden="true"></i></button><button type="button" data-lop="xoa" title="Xóa" aria-label="Xóa" disabled><i data-lucide="trash-2" aria-hidden="true"></i></button><button id="mo-thuoc-tinh" type="button" title="Thuộc tính đối tượng" aria-label="Thuộc tính đối tượng" disabled><i data-lucide="settings-2"></i></button></div></div>
+            <nav id="cac-goc-nhin" class="cac-goc-nhin" aria-label="Chọn góc nhìn áo">
+                <button type="button" data-goc="mat_truoc" aria-pressed="true" title="Mặt trước" disabled><span class="anh-goc-nhin"></span><span>Trước</span></button>
+                <button type="button" data-goc="mat_sau" aria-pressed="false" title="Mặt sau" disabled><span class="anh-goc-nhin"></span><span>Sau</span></button>
+                <button type="button" data-goc="tay_trai" aria-pressed="false" title="Tay trái theo phía của người mặc áo" disabled><span class="anh-goc-nhin"></span><span>Trái</span></button>
+                <button type="button" data-goc="tay_phai" aria-pressed="false" title="Tay phải theo phía của người mặc áo" disabled><span class="anh-goc-nhin"></span><span>Phải</span></button>
+            </nav><p class="ghi-chu-canvas">Trái / phải theo người mặc. Tọa độ lưu theo pixel ảnh gốc.</p>
+<aside id="panel-cong-cu" class="panel-noi panel-trai" hidden aria-labelledby="tieu-de-panel"><div class="dau-panel"><h2 id="tieu-de-panel">Chọn sản phẩm</h2><button id="dong-panel" type="button" class="dong-panel" aria-label="Đóng công cụ"><i data-lucide="x"></i></button></div>
+<section data-panel="san-pham" hidden><div class="truong"><label for="dang-ao">1. Dáng áo</label><select id="dang-ao" class="o-nhap" disabled><option value="">Đang tải dáng áo…</option></select></div><div class="truong"><label for="san-pham">2. Sản phẩm cụ thể</label><select id="san-pham" class="o-nhap" hidden disabled><option value="">Chọn sản phẩm</option></select></div><div id="cac-san-pham-studio" class="cac-san-pham-studio" role="group" aria-label="Sản phẩm thuộc dáng áo đã chọn"></div><p id="ghi-chu-dang-ao" class="chu-phu-studio">Đổi sản phẩm mở bản mới; bản đã lưu được giữ nguyên.</p></section>
+<section data-panel="thong-tin" hidden><div id="thong-tin-san-pham">Chọn sản phẩm để xem thông tin thực tế.</div></section>
+<section data-panel="kich-thuoc" hidden><p class="chu-phu-studio">Số đo từ danh mục kích thước của các biến thể sản phẩm.</p><div id="bang-kich-thuoc">Chưa chọn sản phẩm.</div></section>
+<section data-panel="tai-anh" hidden><div id="khu-upload" class="khu-upload"><label for="tep-anh">Chọn ảnh hoặc kéo thả vào đây</label><input id="tep-anh" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png"><p class="chu-phu-studio">JPG / PNG · tối đa 5 MiB, 25 triệu điểm ảnh</p></div><p id="trang-thai-upload" role="status" class="chu-phu-studio"></p><button id="tai-thu-vien" type="button" class="nut nut-phu">Ảnh của tôi · Tải lại</button><div id="thu-vien-anh" class="thu-vien-anh"></div></section>
+<section data-panel="art" hidden><div id="thu-vien-art" class="thu-vien-anh"></div><p class="chu-phu-studio">Họa tiết TDO, lưu như ảnh thiết kế. Chọn vùng in trước khi thêm.</p></section>
+<section data-panel="ban-cua-toi" hidden><button id="tai-ban-cua-toi" class="nut nut-phu" type="button">Tải lại danh sách</button><div id="cac-ban-cua-toi" class="cac-ban-cua-toi"></div><a class="lien-ket-studio" href="/trang/khach_hang/tai_khoan.html">Mở tài khoản của tôi</a></section>
+<section data-panel="lop" hidden><p class="chu-phu-studio">Các lớp của mặt áo đang xem, lớp trên cùng hiển thị trước.</p><div id="danh-sach-lop" class="danh-sach-lop"></div></section>
+</aside>
+<aside id="panel-doi-tuong" class="panel-noi panel-doi-tuong" hidden aria-labelledby="tieu-de-doi-tuong"><div class="dau-panel"><h2 id="tieu-de-doi-tuong">Thuộc tính</h2><button id="dong-thuoc-tinh" type="button" class="dong-panel" aria-label="Đóng thuộc tính"><i data-lucide="x"></i></button></div><p id="thong-tin-chon" class="chu-phu-studio"></p>            <fieldset id="thuoc-tinh" class="thuoc-tinh-cho" disabled>
+                <legend>Thuộc tính đối tượng</legend>
+<div id="thuoc-tinh-chu" hidden>
+                    <label for="noi-dung-chu">Nội dung (hoặc nhấp đúp chữ trên áo)</label>
+                    <textarea id="noi-dung-chu" class="o-nhap" rows="2"></textarea>
+                    <label for="phong-chu">Font chữ</label>
+                    <select id="phong-chu" class="o-nhap"><option>Be Vietnam Pro</option><option>Arial</option><option>Georgia</option><option>Courier New</option></select>
+                    <div class="luoi-hai"><div><label for="co-chu">Cỡ chữ</label><input id="co-chu" type="number" min="1" max="999999.99" step="0.01" class="o-nhap"></div><div><label for="mau-chu">Màu chữ</label><input id="mau-chu" type="color" class="o-nhap"></div></div>
+                    <div class="kieu-chu-studio" role="group" aria-label="Kiểu chữ toàn bộ đối tượng">
+                        <label><input id="chu-dam" type="checkbox"> <strong>Đậm</strong></label>
+                        <label><input id="chu-nghieng" type="checkbox"> <em>Nghiêng</em></label>
+                        <label><input id="chu-gach-chan" type="checkbox"> <u>Gạch chân</u></label>
+                    </div>
+                    <label for="can-le-chu">Căn lề (văn bản nhiều dòng)</label>
+                    <select id="can-le-chu" class="o-nhap"><option value="left">Trái</option><option value="center">Giữa</option><option value="right">Phải</option></select>
+                    <p class="chu-phu-studio">Áp dụng kiểu chữ cho cả đối tượng. Căn lề dùng cho văn bản nhiều dòng.</p>
+                </div>
+
+                <div class="luoi-hai">
+                    <div class="truong"><label for="toa_do_x">X · px</label><input id="toa_do_x" class="o-nhap" type="number" placeholder="—"></div>
+                    <div class="truong"><label for="toa_do_y">Y · px</label><input id="toa_do_y" class="o-nhap" type="number" placeholder="—"></div>
+                    <div class="truong"><label for="chieu_rong">Rộng · px</label><input id="chieu_rong" class="o-nhap" type="number" placeholder="—"></div>
+                    <div class="truong"><label for="chieu_cao">Cao · px</label><input id="chieu_cao" class="o-nhap" type="number" placeholder="—"></div>
+                    <div class="truong"><label for="goc_xoay">Góc xoay · °</label><input id="goc_xoay" class="o-nhap" type="number" placeholder="—"></div>
+                    <input id="thu_tu_lop" type="hidden">
+                </div>
+                <div id="khoa-ti-le-anh" hidden><label><input id="giu-ti-le" type="checkbox" checked> Khóa tỷ lệ ảnh</label></div></fieldset></aside>
+</section>
+<aside class="panel-dat-ao" aria-label="Chọn màu, kích thước và đặt áo">
+<div class="dau-dat-ao"><span class="nhan-studio">ÁO CỦA BẠN</span><h2 id="ten-san-pham-studio">Chưa chọn sản phẩm</h2><p id="thong-tin-ao" class="chu-phu-studio">Chọn sản phẩm ở thanh công cụ trái.</p></div>
+            <section class="chon-mau-studio" aria-labelledby="tieu-de-mau">
+                <h2 id="tieu-de-mau">Màu áo</h2>
+                <select id="mau" hidden aria-hidden="true" tabindex="-1"><option value="">Chọn màu</option></select>
+                <div id="bang-mau-ao" class="bang-mau-ao" role="group" aria-label="Màu có biến thể đang kinh doanh"></div>
+                <p id="ten-mau-ao" class="chu-phu-studio" aria-live="polite">Chưa chọn màu</p>
+                <p id="canh-bao-anh-mau" class="chu-phu-studio" role="status"></p>
+            </section><select id="kich-thuoc" hidden aria-hidden="true" tabindex="-1"><option value="">Chưa có biến thể</option></select>
+<section class="nhom-studio"><div class="dau-panel"><h2>Size &amp; số lượng</h2><button type="button" class="lien-ket-nho" data-mo-panel="kich-thuoc">Bảng size</button></div><div id="bang-size-ao" class="bang-size-ao"><p class="chu-phu-studio">Chọn màu để nhập số lượng theo size.</p></div><input id="so-luong" type="hidden" value="0"><p id="loi-so-luong" role="status" class="chu-phu-studio"></p><p id="ton-kho" class="chu-phu-studio">Chưa chọn biến thể</p></section>
+<section class="nhom-studio"><label for="vung">Vùng in · mặt đang xem</label><select id="vung" class="o-nhap" disabled><option value="">Chưa có vùng in</option></select><p class="chu-phu-studio">Bấm khung trên áo hoặc chọn vùng tại đây. Nếu đang chọn một lớp, lớp đó sẽ đổi sang vùng mới.</p><details class="chi-tiet-nho"><summary>Thông tin vùng</summary><p id="thong-tin-vung" class="chu-phu-studio"></p><p id="gioi-han-vung" class="chu-phu-studio"></p></details></section>
+<section class="nhom-studio gia-studio"><div class="dong-gia"><span>Giá áo theo size</span><strong id="gia-ao">—</strong></div><div class="dong-gia"><span>Phí in / áo</span><strong id="tong-phi-in">—</strong></div><details class="chi-tiet-nho"><summary>Chi tiết phí vùng in</summary><div id="phi-vung-in" class="phi-vung-in"></div></details><output id="tong-gia" hidden>—</output><div class="dong-gia"><span>Tổng số áo</span><output id="tong-so-ao">0</output></div></section>
+<div class="chan-dat-ao"><div class="dong-gia"><span>Tổng dự kiến</span><strong id="thanh-tien">—</strong></div><button id="them-gio" class="nut nut-chinh" type="button" disabled><i data-lucide="shopping-bag"></i>Thêm vào giỏ hàng</button><p id="pham-vi-studio" class="chu-phu-studio">Lưu thiết kế trước khi thêm giỏ. Giá chính thức được xác định khi thêm giỏ.</p><p id="ket-qua-gio" class="chu-phu-studio" role="status"></p><div id="sau-them-gio" hidden><button id="tiep-tuc-thiet-ke" type="button" class="nut nut-phu">Tiếp tục thiết kế</button><a class="nut nut-chinh" href="/trang/khach_hang/gio_hang.html">Đến giỏ hàng</a></div></div>
+</aside>
+</main>
+<dialog id="hop-xem-truoc" class="hop-xem-truoc" aria-labelledby="tieu-de-xem-truoc" aria-describedby="nhan-xem-truoc">
+  <div class="dau-xem-truoc">
+    <div><h2 id="tieu-de-xem-truoc">Xem trước thiết kế</h2><p id="nhan-xem-truoc"></p></div>
+    <div class="nut-xem-truoc"><button id="ve-bon-mat" class="nut nut-phu" type="button" hidden>Về 4 mặt</button><button id="dong-xem-truoc" class="nut nut-phu" type="button" autofocus>Đóng</button></div>
+  </div>
+  <div id="noi-dung-xem-truoc" class="noi-dung-xem-truoc" tabindex="0" aria-label="Các mặt áo xem trước">
+    <p class="huong-dan-xem-truoc">Bấm vào ảnh để phóng to. Màu mô phỏng có thể khác màu vải thực tế.</p>
+    <div id="cac-mat-xem-truoc" class="cac-mat-xem-truoc"></div>
+    <div id="mat-phong-to" hidden><h3 id="ten-mat-phong-to"></h3><p id="luu-y-mat-phong-to"></p><img id="anh-mat-phong-to" alt=""></div>
+  </div>
+</dialog>
+<noscript>Vui lòng bật JavaScript để sử dụng Studio.</noscript>
+</body></html>

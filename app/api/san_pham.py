@@ -79,6 +79,56 @@ def lay_danh_sach_san_pham(
         ) from loi
 
 
+@router.get(
+    "/quan-tri/danh-sach", response_model=list[ThongTinSanPham],
+    dependencies=[Depends(yeu_cau_vai_tro("quan_tri"))],
+)
+def lay_tat_ca_san_pham_cho_quan_tri(
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Sequence[SanPham]:
+    """Đọc cả sản phẩm đã ngừng kinh doanh, chỉ dành cho quản trị."""
+    try:
+        return phien_csdl.scalars(select(SanPham).order_by(SanPham.ma_san_pham)).all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(503, "Không thể đọc toàn bộ sản phẩm") from loi
+
+
+@router.get(
+    "/quan-tri/{ma_san_pham}/hinh-anh", response_model=list[ThongTinHinhAnhSanPham],
+    dependencies=[Depends(yeu_cau_vai_tro("quan_tri"))],
+)
+def doc_anh_san_pham_cho_quan_tri(
+    ma_san_pham: int, phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Sequence[HinhAnhSanPham]:
+    """Chỉ đọc ảnh có sẵn để hiển thị sản phẩm kể cả khi đã ngừng bán."""
+    try:
+        if ma_san_pham not in PHAM_VI_INT_SQL_SERVER or phien_csdl.get(SanPham, ma_san_pham) is None:
+            raise HTTPException(404, "Không tìm thấy sản phẩm")
+        return phien_csdl.scalars(select(HinhAnhSanPham).where(
+            HinhAnhSanPham.ma_san_pham == ma_san_pham,
+        ).order_by(HinhAnhSanPham.la_anh_chinh.desc(), HinhAnhSanPham.ma_hinh_anh)).all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(503, "Không thể đọc ảnh sản phẩm") from loi
+
+
+@router.get(
+    "/quan-tri/{ma_san_pham}/vung-thiet-ke", response_model=list[ThongTinVungThietKe],
+    dependencies=[Depends(yeu_cau_vai_tro("quan_tri"))],
+)
+def doc_vung_thiet_ke_cho_quan_tri(
+    ma_san_pham: int, phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Sequence[VungThietKe]:
+    """Đọc vùng của cả sản phẩm ngừng bán để quản trị cấu hình và giá in."""
+    try:
+        if ma_san_pham not in PHAM_VI_INT_SQL_SERVER or phien_csdl.get(SanPham, ma_san_pham) is None:
+            raise HTTPException(404, "Không tìm thấy sản phẩm")
+        return phien_csdl.scalars(select(VungThietKe).where(
+            VungThietKe.ma_san_pham == ma_san_pham,
+        ).order_by(VungThietKe.ma_vung_thiet_ke)).all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(503, "Không thể đọc vùng thiết kế của sản phẩm") from loi
+
+
 @router.get("/{ma_san_pham}", response_model=ThongTinSanPham)
 def lay_chi_tiet_san_pham(
     ma_san_pham: int,

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+    <title>Danh mục sản phẩm · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css"><link rel="stylesheet" href="/css/quan_tri.css"><link rel="stylesheet" href="/css/quan_tri_danh_muc.css">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/quan_tri_danh_muc.js"></script>
+</head>
+<body class="trang-quan-tri" data-trang-quan-tri="danh-muc" data-vai-tro="quan_tri">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <div id="qt-cho" class="qt-cho" role="status">Đang xác thực quyền truy cập…</div>
+    <div id="qt-khung" class="qt-bo-cuc" hidden>
+        <aside id="qt-sidebar" class="qt-sidebar" data-qt-sidebar aria-label="Điều hướng quản trị"></aside>
+        <button id="qt-nen-menu" class="qt-nen-menu" type="button" aria-label="Đóng menu" hidden></button>
+        <div id="qt-noi-dung" class="qt-noi-dung">
+            <header class="qt-header" data-qt-header></header>
+            <main id="noi-dung" class="qt-main" tabindex="-1">
+                <div class="qt-dau-trang"><div><p class="qt-duong-dan">Không gian quản trị</p><h1>Danh mục sản phẩm</h1><p class="qt-chu-phu">Quản lý loại áo, bảng màu và kích thước.</p></div><button id="dm-them" class="nut nut-chinh" type="button" disabled><i data-lucide="plus" aria-hidden="true"></i>Thêm mới</button></div>
+                <p id="dm-thong-diep" class="qt-thong-diep" role="status"></p>
+                <div class="dm-tab" role="tablist" aria-label="Nhóm danh mục">
+                    <button id="dm-tab-loai_ao" role="tab" aria-selected="true" aria-controls="dm-panel" tabindex="0" data-tab="loai_ao" type="button">Loại áo</button>
+                    <button id="dm-tab-mau_sac" role="tab" aria-selected="false" aria-controls="dm-panel" tabindex="-1" data-tab="mau_sac" type="button">Màu sắc</button>
+                    <button id="dm-tab-kich_thuoc" role="tab" aria-selected="false" aria-controls="dm-panel" tabindex="-1" data-tab="kich_thuoc" type="button">Kích thước</button>
+                </div>
+                <section id="dm-panel" class="qt-cong-viec" role="tabpanel" aria-labelledby="dm-tab-loai_ao" tabindex="0">
+                    <div class="qt-dau-danh-sach dm-bo-loc"><div><label for="dm-tim">Tìm tên hoặc mã danh mục</label><input id="dm-tim" class="o-nhap" type="search" placeholder="Tìm trong nhóm đang chọn" autocomplete="off"></div><div class="dm-loc-trang-thai"><label for="dm-loc-trang-thai">Trạng thái</label><select id="dm-loc-trang-thai" class="o-nhap"><option value="tat_ca">Tất cả</option><option value="dang_hien">Đang hiện</option><option value="da_an">Đã ẩn</option></select></div><button id="dm-tai-lai" type="button" class="nut nut-vien" disabled>Làm mới</button></div>
+                    <p class="dm-ghi-chu">Quản lý cả danh mục đang hiện và đã ẩn. Ẩn hoặc Khôi phục chỉ đổi trạng thái, giữ nguyên sản phẩm, biến thể và các liên kết.</p>
+                    <div id="dm-danh-sach" class="qt-vung-danh-sach" tabindex="0" aria-label="Danh sách danh mục" aria-busy="true"></div>
+                    <div class="dm-phan-trang"><span id="dm-so-dong">—</span><div><label for="dm-moi-trang">Mỗi trang</label><select id="dm-moi-trang" class="o-nhap"><option value="10">10</option><option value="20">20</option><option value="50">50</option></select><button id="dm-truoc" class="nut nut-vien" type="button" disabled>Trước</button><span id="dm-trang">—</span><button id="dm-sau" class="nut nut-vien" type="button" disabled>Sau</button></div></div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <dialog id="dm-hop-sua" aria-labelledby="dm-tieu-de-sua">
+        <form id="dm-form-sua"><h2 id="dm-tieu-de-sua">Thêm danh mục</h2><div id="dm-cac-truong"></div><p id="dm-loi-sua" role="alert"></p><div class="hang"><button id="dm-dong-sua" class="nut nut-vien" type="button">Quay lại</button><button id="dm-luu" class="nut nut-chinh" type="submit">Lưu danh mục</button></div></form>
+    </dialog>
+    <dialog id="dm-hop-an" aria-labelledby="dm-tieu-de-an">
+        <h2 id="dm-tieu-de-an">Ẩn danh mục</h2><p id="dm-mo-ta-an"></p><p class="dm-loi-nhac">Chỉ đổi trạng thái danh mục. Sản phẩm, biến thể và dữ liệu liên quan được giữ nguyên.</p><p id="dm-loi-an" role="alert"></p><div class="hang"><button id="dm-dong-an" class="nut nut-vien" type="button">Quay lại</button><button id="dm-xac-nhan-an" class="nut nut-chinh" type="button">Xác nhận ẩn</button></div>
+    </dialog>
+    <noscript><p class="qt-cho">Bật JavaScript để xác thực và quản lý danh mục.</p></noscript>
+</body>
+</html>

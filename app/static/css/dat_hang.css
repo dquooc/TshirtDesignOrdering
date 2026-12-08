@@ -1,0 +1,42 @@
+/* Trang đặt hàng dùng nền nội dung trắng. */
+.trang-dat-hang { background: #FFFFFF; color: #171717; }
+.trang-dat-hang .tieu-de-trang { font-size: clamp(28px, 3vw, 36px); }
+#thong-diep-dat-hang { margin-bottom: 24px; font-size: 14px; overflow-wrap: anywhere; }
+.bo-cuc-dat-hang { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 440px); gap: 48px; align-items: start; }
+.bo-cuc-dat-hang h2, .don-da-dat h2 { font-size: 20px; margin-bottom: 24px; letter-spacing: -.02em; }
+.thong-tin-giao-hang fieldset { padding: 0; margin: 0; border: 0; min-width: 0; }
+.nhan-an { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.thong-tin-giao-hang label { font-size: 14px; }
+.thong-tin-giao-hang textarea { resize: vertical; }
+.chu-phu-dat-hang { font-size: 12px; line-height: 1.6; color: #60605D; }
+.tom-tat-dat-hang { border: 1px solid #DDDDD8; border-radius: 12px; padding: 24px; background: #FFFFFF; }
+.tom-tat-dat-hang .hang h2 { margin: 0; }
+#tai-lai-gio { font-size: 12px; min-height: 36px; padding: 8px 12px; }
+#cac-ao-dat-hang { margin: 24px 0; max-height: 560px; overflow-y: auto; }
+.ao-dat-hang { padding: 16px 0; border-bottom: 1px solid #DDDDD8; }
+.ao-dat-hang:first-child { padding-top: 0; }
+.ao-dat-hang h3 { font-size: 15px; line-height: 1.5; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.ao-dat-hang p, .ao-dat-hang details { font-size: 12px; margin-top: 8px; }
+.ao-dat-hang summary { cursor: pointer; }
+.gia-tom-tat { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 12px; font-size: 14px; }
+.tong-dat-hang { border-top: 1px solid #DDDDD8; padding-top: 16px; margin-bottom: 16px; }
+.tong-dat-hang strong { font-size: 20px; }
+#xac-nhan-dat-hang { width: 100%; margin-top: 24px; }
+.trang-dat-hang button:disabled { opacity: .5; cursor: not-allowed; }
+.doi-chieu-don { padding: 16px; background: #FFF0D4; color: #754400; border-radius: 8px; margin-bottom: 24px; }
+.doi-chieu-don .hang { margin-top: 16px; }
+.don-da-dat { border: 1px solid #DDDDD8; border-radius: 12px; padding: 32px; }
+.thuoc-tinh-don { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 12px 24px; margin: 0; font-size: 14px; }
+.thuoc-tinh-don dt { color: #60605D; }
+.thuoc-tinh-don dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+#chi-tiet-don { margin-top: 24px; }
+#chi-tiet-don p { margin-bottom: 16px; }
+.hanh-dong-sau-dat { margin-top: 24px; }
+.canh-bao-dat-hang { color: #754400; background: #FFF0D4; padding: 8px; border-radius: 8px; }
+@media (max-width: 900px) { .bo-cuc-dat-hang { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+@media (max-width: 600px) {
+    .tom-tat-dat-hang, .don-da-dat { padding: 24px 16px; }
+    .thuoc-tinh-don { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    .thuoc-tinh-don dd { margin-bottom: 12px; }
+    #cac-ao-dat-hang { max-height: none; overflow: visible; }
+}

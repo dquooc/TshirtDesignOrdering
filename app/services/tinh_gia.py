@@ -13,6 +13,9 @@ from app.models import (
 )
 from app.schemas.bien_the_san_pham import GIA_TRI_INT_TOI_DA
 from app.schemas.tinh_gia import PhiVungIn, ThongTinGiaAo
+from app.services.thiet_ke import dung_goc_nhin
+from app.services.san_xuat import doc_du_lieu_san_xuat
+from app.services.vung_in import doc_vung_cat, kiem_tra_phan_giao
 
 
 def tinh_don_gia(
@@ -44,18 +47,30 @@ def tinh_don_gia(
         # Dữ liệu mặt áo cũ chưa ánh xạ thành phần không đủ để xác định phí.
         if not cac_thanh_phan and (ban_thiet_ke.du_lieu_mat_truoc or ban_thiet_ke.du_lieu_mat_sau):
             raise HTTPException(status_code=409, detail="Thiết kế chưa có thành phần xác định vùng in")
+        cac_vung_bao_toan = None
+        if ban_thiet_ke.du_lieu_san_xuat is not None and doc_vung_cat(ban_thiet_ke) is not None:
+            du_lieu_goc = doc_du_lieu_san_xuat(ban_thiet_ke)
+            cac_vung_bao_toan = {v.ma_vung_thiet_ke: v for v in du_lieu_goc.vung_in}
         cac_ma_da_tinh = set()
         for thanh_phan, vung in cac_thanh_phan:
             if thanh_phan.ma_vung_thiet_ke is None or vung is None:
                 raise HTTPException(status_code=409, detail="Có thành phần thiết kế chưa xác định vùng in")
             if vung.ma_san_pham != bien_the.ma_san_pham:
                 raise HTTPException(status_code=422, detail="Vùng in không thuộc sản phẩm của bản thiết kế")
+            vung_kiem_tra = vung
+            if cac_vung_bao_toan is not None:
+                vung_kiem_tra = cac_vung_bao_toan.get(vung.ma_vung_thiet_ke)
+                if vung_kiem_tra is None:
+                    raise HTTPException(409, "Thiếu vùng cắt đã bảo toàn của bản thiết kế")
+            if not dung_goc_nhin(thanh_phan.mat_thiet_ke, vung_kiem_tra.vi_tri):
+                raise HTTPException(status_code=409, detail="Vùng in không khớp góc nhìn của thành phần thiết kế")
+            kiem_tra_phan_giao(ban_thiet_ke, thanh_phan, vung_kiem_tra)
             if vung.gia_in is None:
                 raise HTTPException(status_code=409, detail="Vùng in đang dùng chưa được thiết lập giá")
             if vung.ma_vung_thiet_ke not in cac_ma_da_tinh:
                 cac_ma_da_tinh.add(vung.ma_vung_thiet_ke)
                 cac_vung_in.append(PhiVungIn(
-                    ma_vung_thiet_ke=vung.ma_vung_thiet_ke, vi_tri=vung.vi_tri, gia_in=vung.gia_in,
+                    ma_vung_thiet_ke=vung.ma_vung_thiet_ke, vi_tri=vung_kiem_tra.vi_tri, gia_in=vung.gia_in,
                 ))
     phi_in = sum((vung.gia_in for vung in cac_vung_in), Decimal("0.00"))
     don_gia = bien_the.gia_ban + phi_in

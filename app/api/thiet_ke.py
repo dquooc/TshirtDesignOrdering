@@ -21,6 +21,7 @@ from app.schemas.thiet_ke import (
 )
 
 from app.services import thiet_ke as dich_vu_thiet_ke
+from app.services.vung_in import kiem_tra_phan_giao
 
 
 router = APIRouter(prefix="/thiet-ke", tags=["thiet-ke"])
@@ -43,17 +44,20 @@ def sao_chep_ban_thiet_ke(
 
 
 def _kiem_tra_vung_cua_san_pham(
-    phien_csdl: Session, ma_vung_thiet_ke: int, ma_san_pham: int,
-) -> None:
+    phien_csdl: Session, ma_vung_thiet_ke: int, ma_san_pham: int, mat_thiet_ke: str,
+) -> VungThietKe:
     """Giữ tham chiếu vùng hợp lệ đến khi lưu thành phần."""
-    ma_vung = phien_csdl.scalar(
-        select(VungThietKe.ma_vung_thiet_ke).where(
+    vung = phien_csdl.scalar(
+        select(VungThietKe).where(
             VungThietKe.ma_vung_thiet_ke == ma_vung_thiet_ke,
             VungThietKe.ma_san_pham == ma_san_pham,
         ).with_hint(VungThietKe.__table__, "WITH (HOLDLOCK)", dialect_name="mssql")
     )
-    if ma_vung is None:
+    if vung is None:
         raise HTTPException(status_code=422, detail="Vùng in không tồn tại hoặc không thuộc sản phẩm")
+    if not dich_vu_thiet_ke.dung_goc_nhin(mat_thiet_ke, vung.vi_tri):
+        raise HTTPException(status_code=422, detail="Vùng in không thuộc góc nhìn của thành phần")
+    return vung
 
 
 @router.get("/cua-toi", response_model=list[ThongTinBanThietKe])
@@ -157,6 +161,19 @@ def tao_ban_thiet_ke(
         ) from loi
 
     return thong_tin
+
+
+@router.delete(
+    "/{ma_ban_thiet_ke}", status_code=status.HTTP_204_NO_CONTENT, response_class=Response,
+)
+def xoa_ban_thiet_ke(
+    ma_ban_thiet_ke: int,
+    khach_hang: NguoiDung = Depends(yeu_cau_vai_tro("khach_hang")),
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Response:
+    """Xóa bản chưa sử dụng của chính khách hàng đang đăng nhập."""
+    dich_vu_thiet_ke.xoa_ban_thiet_ke(ma_ban_thiet_ke, khach_hang, phien_csdl)
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @router.patch("/{ma_ban_thiet_ke}", response_model=ThongTinBanThietKe)
@@ -291,8 +308,8 @@ def cap_nhat_chi_tiet_ban_thiet_ke(
                 status_code=422, detail="Dữ liệu thành phần sau cập nhật không hợp lệ"
             ) from loi
 
-        _kiem_tra_vung_cua_san_pham(
-            phien_csdl, thanh_phan.ma_vung_thiet_ke, ban_thiet_ke.ma_san_pham
+        vung = _kiem_tra_vung_cua_san_pham(
+            phien_csdl, thanh_phan.ma_vung_thiet_ke, ban_thiet_ke.ma_san_pham, thanh_phan.mat_thiet_ke
         )
 
         if thanh_phan.loai_thanh_phan in ("chu", "bieu_tuong"):
@@ -319,7 +336,7 @@ def cap_nhat_chi_tiet_ban_thiet_ke(
             if kich_thuoc is not None and kich_thuoc <= 0:
                 raise HTTPException(status_code=422, detail="Chiều rộng và chiều cao phải lớn hơn 0")
 
-        # Chua kiem tra nam trong vung khi chua thong nhat he toa do va don vi.
+        kiem_tra_phan_giao(ban_thiet_ke, thanh_phan, vung)
         for ten_truong, gia_tri in du_lieu_cap_nhat.items():
             setattr(chi_tiet, ten_truong, gia_tri)
         ban_thiet_ke.ngay_cap_nhat = func.sysdatetime()
@@ -386,9 +403,10 @@ def tao_chi_tiet_ban_thiet_ke(
             if kich_thuoc is not None and kich_thuoc <= 0:
                 raise HTTPException(status_code=422, detail="Chiều rộng và chiều cao phải lớn hơn 0")
 
-        _kiem_tra_vung_cua_san_pham(
-            phien_csdl, du_lieu.ma_vung_thiet_ke, ban_thiet_ke.ma_san_pham
+        vung = _kiem_tra_vung_cua_san_pham(
+            phien_csdl, du_lieu.ma_vung_thiet_ke, ban_thiet_ke.ma_san_pham, du_lieu.mat_thiet_ke
         )
+        kiem_tra_phan_giao(ban_thiet_ke, du_lieu, vung)
 
         chi_tiet = ChiTietBanThietKe(
             ma_ban_thiet_ke=ban_thiet_ke.ma_ban_thiet_ke,

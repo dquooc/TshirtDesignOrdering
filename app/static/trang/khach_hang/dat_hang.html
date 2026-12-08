@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Đặt hàng · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css">
+    <link rel="stylesheet" href="/css/dat_hang.css">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/dat_hang.js"></script>
+</head>
+<body data-trang="dat-hang" class="trang-dat-hang">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <header data-header></header>
+    <main id="noi-dung" class="khung khu-vuc">
+        <div class="tieu-de-muc hang giua">
+            <h1 id="tieu-de-trang" class="tieu-de-trang">Đặt hàng</h1>
+            <a class="lien-ket" href="/trang/khach_hang/gio_hang.html">Quay lại giỏ hàng</a>
+        </div>
+        <p id="thong-diep-dat-hang" role="status">Đang xác thực tài khoản…</p>
+        <div id="doi-chieu-don" class="doi-chieu-don" hidden>
+            <p>Kết quả gửi đơn chưa rõ. Hãy kiểm tra đơn hàng trong tài khoản trước khi đặt lại.</p>
+            <div class="hang">
+                <a class="nut nut-phu" href="/trang/khach_hang/don_hang.html" target="_blank" rel="noopener">Mở tài khoản kiểm tra đơn</a>
+                <button id="da-doi-chieu" class="nut nut-vien" type="button">Đã đối chiếu, tiếp tục</button>
+            </div>
+        </div>
+        <div id="bo-cuc-dat-hang" class="bo-cuc-dat-hang">
+            <form id="form-dat-hang" class="thong-tin-giao-hang">
+                <h2>Thông tin giao hàng</h2>
+                <fieldset id="truong-giao-hang" disabled>
+                    <legend class="nhan-an">Người nhận và địa chỉ</legend>
+                    <div class="truong"><label for="ten-nguoi-nhan">Họ tên người nhận</label><input id="ten-nguoi-nhan" name="ten_nguoi_nhan" class="o-nhap" autocomplete="shipping name" required maxlength="150"></div>
+                    <div class="truong"><label for="so-dien-thoai-nhan">Số điện thoại</label><input id="so-dien-thoai-nhan" name="so_dien_thoai_nhan" class="o-nhap" type="tel" autocomplete="shipping tel" required maxlength="20" aria-describedby="huong-dan-dien-thoai"><p id="huong-dan-dien-thoai" class="chu-phu-dat-hang">Chỉ dùng chữ số, có thể bắt đầu bằng dấu +.</p></div>
+                    <div class="truong"><label for="dia-chi-giao-hang">Địa chỉ giao hàng</label><textarea id="dia-chi-giao-hang" name="dia_chi_giao_hang" class="o-nhap" rows="3" autocomplete="shipping street-address" required maxlength="500" placeholder="Số nhà, đường, phường/xã, tỉnh/thành phố"></textarea></div>
+                    <div class="truong"><label for="ghi-chu">Ghi chú (không bắt buộc)</label><textarea id="ghi-chu" name="ghi_chu" class="o-nhap" rows="3" maxlength="1000"></textarea></div>
+                </fieldset>
+            </form>
+            <aside class="tom-tat-dat-hang" aria-labelledby="tieu-de-tom-tat">
+                <div class="hang giua"><h2 id="tieu-de-tom-tat">Đơn hàng của bạn</h2><button id="tai-lai-gio" class="nut nut-vien" type="button" disabled>Cập nhật giỏ</button></div>
+                <div id="cac-ao-dat-hang" aria-busy="true"></div>
+                <div class="gia-tom-tat"><span>Số lượng</span><strong id="so-ao-dat-hang">—</strong></div>
+                <div class="gia-tom-tat"><span>Tiền hàng</span><strong id="tien-hang">—</strong></div>
+                <div class="gia-tom-tat"><span>Phí vận chuyển dự kiến</span><strong id="phi-van-chuyen">—</strong></div>
+                <div class="gia-tom-tat tong-dat-hang"><span>Tổng dự kiến</span><strong id="tong-dat-hang">—</strong></div>
+                <p class="chu-phu-dat-hang">Thanh toán khi nhận hàng (COD). Giá và tồn kho được hệ thống xác nhận khi đặt.</p>
+                <button id="xac-nhan-dat-hang" form="form-dat-hang" type="submit" class="nut nut-chinh" disabled>Xác nhận đặt hàng</button>
+            </aside>
+        </div>
+        <section id="don-da-dat" class="don-da-dat" hidden aria-labelledby="tieu-de-don">
+            <h2 id="tieu-de-don" tabindex="-1">Thông tin đơn hàng</h2>
+            <div id="thong-tin-don"></div>
+            <div id="chi-tiet-don"></div>
+            <button id="tai-lai-don" class="nut nut-vien" type="button" hidden>Tải lại chi tiết đơn</button>
+            <div class="hang hanh-dong-sau-dat">
+                <a id="xem-don-hang" class="nut nut-chinh" href="/trang/khach_hang/tai_khoan.html">Xem đơn hàng</a>
+                <a class="nut nut-phu" href="/trang/khach_hang/san_pham.html">Tiếp tục mua sắm</a>
+            </div>
+        </section>
+    </main>
+    <footer data-footer></footer>
+    <noscript><p class="khung">Bật JavaScript để đặt hàng và xem thông tin đơn.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Giỏ hàng · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css">
+    <link rel="stylesheet" href="/css/gio_hang.css">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/gio_hang.js"></script>
+</head>
+<body data-trang="gio-hang" class="trang-gio-hang">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <header data-header></header>
+    <main id="noi-dung" class="khung khu-vuc">
+        <div class="tieu-de-muc hang giua">
+            <h1 class="tieu-de-trang">Giỏ hàng</h1>
+            <button id="tai-gio" type="button" class="nut nut-vien" disabled>Tải lại giỏ</button>
+        </div>
+        <p id="thong-diep-gio" role="status">Đang xác thực tài khoản…</p>
+        <div class="bo-cuc-gio">
+            <section aria-label="Sản phẩm trong giỏ" id="du-lieu-gio" aria-busy="true"></section>
+            <aside class="tom-tat-gio" aria-labelledby="tieu-de-tom-tat">
+                <h2 id="tieu-de-tom-tat">Tóm tắt đơn hàng</h2>
+                <div class="dong-tom-tat"><span>Số lượng</span><strong id="tong-so-ao">—</strong></div>
+                <div class="dong-tom-tat tong-tien-gio"><span>Tiền hàng</span><strong id="tong-tien-gio">—</strong></div>
+                <p class="ghi-chu-gio">Giá hiện tại do hệ thống tính. Phí vận chuyển được xác định khi đặt hàng.</p>
+                <button id="dat-hang" type="button" class="nut nut-chinh" disabled aria-describedby="pham-vi-dat-hang">Tiến hành đặt hàng</button>
+                <p id="pham-vi-dat-hang" class="ghi-chu-gio">Đặt toàn bộ áo trong giỏ và nhập thông tin giao hàng ở bước tiếp theo.</p>
+            </aside>
+        </div>
+        <div class="hang khu-vuc">
+            <a id="ve-studio" class="nut nut-chinh" href="/trang/khach_hang/thiet_ke.html">Tiếp tục thiết kế</a>
+            <a class="nut nut-phu" href="/trang/khach_hang/san_pham.html">Xem sản phẩm</a>
+        </div>
+    </main>
+    <footer data-footer></footer>
+    <noscript><p class="khung">Bật JavaScript để đọc giỏ hàng.</p></noscript>
+</body>
+</html>

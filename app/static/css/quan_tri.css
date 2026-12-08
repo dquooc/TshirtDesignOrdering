@@ -1,0 +1,96 @@
+/* Layout quản trị, chỉ nạp trên các trang quan_tri. */
+.trang-quan-tri { --qt-nen: #F7F7F5; --qt-vien: #E3E5E1; --qt-chu-phu: #60605D; background: var(--qt-nen); color: #171717; font-size: 14px; line-height: 1.6; }
+.trang-quan-tri .bieu-tuong { width: 18px; height: 18px; stroke-width: 1.7; }
+.trang-quan-tri .nut { min-height: 40px; padding: 10px 16px; font-size: 13px; }
+.qt-cho { max-width: 560px; margin: 80px auto; padding: 32px; color: #60605D; text-align: center; }
+.qt-bo-cuc { min-height: 100vh; min-height: 100dvh; display: grid; grid-template-columns: 240px minmax(0, 1fr); }
+.qt-sidebar { position: sticky; top: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; padding: 32px 16px 24px; background: #0F0F0F; color: #F5F5F5; overflow-y: auto; }
+.qt-thuong-hieu { display: flex; align-items: center; justify-content: space-between; padding: 0 16px; }
+.qt-thuong-hieu img { width: 108px; height: auto; }
+.qt-vai-tro { margin: 16px 16px 32px; font-size: 12px; color: #BDBDBD; }
+.qt-menu { display: grid; gap: 8px; }
+.qt-menu a, .qt-menu button, .qt-dang-xuat { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 12px 16px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: #BDBDBD; font-size: 13px; }
+.qt-menu a[aria-current="page"] { background: #7CFF4F; color: #0F0F0F; font-weight: 600; }
+.qt-menu button:disabled { opacity: 1; cursor: not-allowed; color: #858585; }
+.qt-menu small { margin-left: auto; font-size: 10px; white-space: nowrap; color: #BDBDBD; }
+.qt-menu a:hover, .qt-menu button:hover:not(:disabled), .qt-dang-xuat:hover { border-color: #2A2A2A; color: #F5F5F5; }
+.qt-menu a[aria-current="page"]:hover { color: #0F0F0F; border-color: #7CFF4F; }
+.qt-sidebar-cuoi { margin-top: auto; padding-top: 32px; }
+.qt-dang-xuat { cursor: pointer; }
+.qt-noi-dung { min-width: 0; }
+.qt-header { min-height: 80px; padding: 16px 32px; border-bottom: 1px solid var(--qt-vien); background: #FFFFFF; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.qt-header-trai { display: flex; align-items: center; gap: 16px; }
+.qt-vi-tri { color: var(--qt-chu-phu); font-size: 13px; }
+.qt-tai-khoan { display: inline-flex; align-items: center; gap: 12px; padding: 4px; background: transparent; border: 0; text-align: left; color: #171717; }
+.qt-tai-khoan strong { display: block; font-size: 13px; font-weight: 600; }
+.qt-tai-khoan small { display: block; color: var(--qt-chu-phu); font-size: 11px; }
+.qt-anh-dai-dien { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #E9F5E3; color: #245313; font-weight: 600; }
+.qt-main { padding: 40px 32px; max-width: 1600px; margin: 0 auto; }
+.qt-dau-trang { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 24px; }
+.qt-duong-dan { font-size: 12px; color: var(--qt-chu-phu); margin-bottom: 8px; }
+.qt-main h1 { font-size: clamp(28px, 3vw, 36px); font-weight: 700; letter-spacing: -.04em; }
+.qt-chu-phu { margin-top: 8px; font-size: 13px; color: var(--qt-chu-phu); }
+.qt-thong-diep { min-height: 24px; margin-bottom: 24px; font-size: 12px; color: var(--qt-chu-phu); }
+.qt-thong-diep.loi { color: #B91C1C; }
+.qt-cac-chi-so { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 32px; }
+.qt-the-chi-so { background: #FFFFFF; border: 1px solid var(--qt-vien); border-radius: 12px; padding: 24px; min-width: 0; }
+.qt-nhan-chi-so { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.qt-nhan-chi-so h2 { font-size: 13px; line-height: 1.5; font-weight: 500; letter-spacing: 0; }
+.qt-nhan-chi-so .bieu-tuong { color: #60605D; flex-shrink: 0; }
+.qt-the-chi-so > strong { display: block; font-size: clamp(28px, 3vw, 40px); line-height: 1.2; font-weight: 600; letter-spacing: -.04em; font-variant-numeric: tabular-nums; margin: 24px 0 12px; }
+.qt-the-chi-so > p { margin: 0; font-size: 11px; color: var(--qt-chu-phu); }
+.qt-the-noi-bat { background: #171717; border-color: #171717; color: #F5F5F5; }
+.qt-the-noi-bat > strong, .qt-the-noi-bat .bieu-tuong { color: #7CFF4F; }
+.qt-the-noi-bat > p { color: #BDBDBD; }
+.qt-cong-viec { background: #FFFFFF; border: 1px solid var(--qt-vien); border-radius: 12px; overflow: hidden; }
+.qt-dau-danh-sach { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px; }
+.qt-dau-danh-sach h2 { font-size: 18px; letter-spacing: -.02em; }
+.qt-loc { min-width: 180px; }
+.qt-loc label { display: block; margin-bottom: 4px; font-size: 11px; color: var(--qt-chu-phu); }
+.qt-loc .o-nhap { min-height: 38px; padding: 8px 12px; font-size: 12px; }
+.qt-vung-danh-sach { overflow-x: auto; }
+.qt-vung-danh-sach th { background: #F7F7F5; color: #60605D; font-size: 11px; font-weight: 500; padding: 12px 24px; border-color: var(--qt-vien); }
+.qt-vung-danh-sach td { font-size: 12px; padding: 16px 24px; border-color: var(--qt-vien); }
+.qt-vung-danh-sach td:first-child { font-weight: 600; max-width: 280px; white-space: normal; overflow-wrap: anywhere; }
+.qt-vung-danh-sach .trang-thai { border: 0; border-radius: 0; }
+.qt-trang-thai { display: inline-flex; align-items: center; gap: 8px; }
+.qt-trang-thai::before { content: ''; display: block; width: 6px; height: 6px; background: #287A16; border-radius: 50%; }
+.qt-yeu-cau-huy { color: #754400; }
+.qt-chan-danh-sach { border-top: 1px solid var(--qt-vien); padding: 16px 24px; display: flex; justify-content: space-between; gap: 16px; font-size: 11px; color: var(--qt-chu-phu); }
+.qt-thong-tin-tai-khoan { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 12px 16px; font-size: 13px; }
+.qt-thong-tin-tai-khoan dt { color: #60605D; }
+.qt-thong-tin-tai-khoan dd { margin: 0; overflow-wrap: anywhere; }
+.qt-nut-menu, .qt-dong-menu { display: none; }
+.qt-nen-menu { position: fixed; inset: 0; background: #0006; border: 0; z-index: 20; }
+@media (hover: hover) and (pointer: fine) { .qt-vung-danh-sach tbody tr:hover { background: #FAFBF9; } }
+@media (max-width: 1280px) { .qt-the-chi-so { padding: 20px 16px; } .qt-nhan-chi-so { gap: 8px; } .qt-main { padding: 32px 24px; } }
+@media (max-width: 1100px) { .qt-cac-chi-so { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 960px) {
+    .qt-bo-cuc { grid-template-columns: minmax(0, 1fr); }
+    .qt-sidebar { position: fixed; inset: 0 auto 0 0; width: 260px; max-width: calc(100% - 48px); z-index: 30; }
+    .qt-nut-menu, .qt-dong-menu { display: inline-flex; justify-content: center; align-items: center; width: 36px; height: 36px; padding: 8px; border-radius: 8px; border: 1px solid #E3E5E1; background: transparent; color: inherit; }
+    .qt-dong-menu { border-color: #2A2A2A; }
+    .qt-header { padding: 16px 24px; }
+}
+@media (max-width: 600px) {
+    .qt-header { padding: 12px 16px; gap: 16px; }
+    .qt-vi-tri { display: none; }
+    .qt-main { padding: 24px 16px; }
+    .qt-dau-trang, .qt-dau-danh-sach { align-items: stretch; flex-direction: column; gap: 16px; }
+    .qt-cac-chi-so { gap: 12px; }
+    .qt-the-chi-so { padding: 16px 12px; }
+    .qt-nhan-chi-so .bieu-tuong { display: none; }
+    .qt-the-chi-so > strong { margin-top: 16px; font-size: 32px; }
+    .qt-dau-danh-sach { padding: 20px 16px; }
+    .qt-chan-danh-sach { padding: 16px; flex-direction: column; gap: 8px; }
+    .qt-vung-danh-sach th, .qt-vung-danh-sach td { padding-left: 16px; padding-right: 16px; }
+    .qt-tai-khoan small { max-width: 160px; overflow: hidden; text-overflow: ellipsis; }
+}
+@media (prefers-reduced-motion: reduce) { .trang-quan-tri { scroll-behavior: auto; } }
+
+.qt-caption { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.qt-vung-danh-sach { scrollbar-gutter: stable; }
+
+.qt-tai-khoan > span:last-child { min-width: 0; }
+.qt-tai-khoan strong, .qt-tai-khoan small { max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 600px) { .qt-tai-khoan strong, .qt-tai-khoan small { max-width: 160px; } }

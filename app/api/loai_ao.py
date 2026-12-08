@@ -40,6 +40,26 @@ def lay_danh_sach_loai_ao(
         ) from loi
 
 
+@router.get(
+    "/quan-tri/danh-sach",
+    response_model=list[ThongTinLoaiAo],
+    dependencies=[Depends(yeu_cau_vai_tro("quan_tri"))],
+)
+def lay_tat_ca_loai_ao_cho_quan_tri(
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Sequence[LoaiAo]:
+    """Đọc toàn bộ loại áo, gồm cả mục đã ẩn, chỉ dành cho quản trị."""
+    try:
+        return phien_csdl.execute(
+            select(LoaiAo).order_by(LoaiAo.ma_loai_ao.asc())
+        ).scalars().all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Không thể đọc toàn bộ danh sách loại áo",
+        ) from loi
+
+
 @router.post(
     "",
     response_model=ThongTinLoaiAo,

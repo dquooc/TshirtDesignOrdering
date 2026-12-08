@@ -13,3 +13,5 @@ env/
 node_modules/
 uploads/
 /DuLieuMau_TshirtDesignOrdering.sql
+/.cache/
+/du_lieu_noi_bo/

@@ -1,0 +1,26 @@
+﻿ma_san_pham,ten_san_pham,mau_sac,ma_mau,mat_truoc,mat_sau,tay_trai,tay_phai
+71,Áo thun cổ tròn,Trắng,#FFFFFF,ao_co_tron/01_trang_FFFFFF/mat_truoc.png,ao_co_tron/01_trang_FFFFFF/mat_sau.png,ao_co_tron/01_trang_FFFFFF/tay_trai.png,ao_co_tron/01_trang_FFFFFF/tay_phai.png
+71,Áo thun cổ tròn,Đen,#000000,ao_co_tron/02_den_000000/mat_truoc.png,ao_co_tron/02_den_000000/mat_sau.png,ao_co_tron/02_den_000000/tay_trai.png,ao_co_tron/02_den_000000/tay_phai.png
+71,Áo thun cổ tròn,Xám,#C0C0C0,ao_co_tron/03_xam_C0C0C0/mat_truoc.png,ao_co_tron/03_xam_C0C0C0/mat_sau.png,ao_co_tron/03_xam_C0C0C0/tay_trai.png,ao_co_tron/03_xam_C0C0C0/tay_phai.png
+71,Áo thun cổ tròn,Hồng Dâu,#FFC0CB,ao_co_tron/04_hong_dau_FFC0CB/mat_truoc.png,ao_co_tron/04_hong_dau_FFC0CB/mat_sau.png,ao_co_tron/04_hong_dau_FFC0CB/tay_trai.png,ao_co_tron/04_hong_dau_FFC0CB/tay_phai.png
+71,Áo thun cổ tròn,Xanh Biển,#D1EAFF,ao_co_tron/05_xanh_bien_D1EAFF/mat_truoc.png,ao_co_tron/05_xanh_bien_D1EAFF/mat_sau.png,ao_co_tron/05_xanh_bien_D1EAFF/tay_trai.png,ao_co_tron/05_xanh_bien_D1EAFF/tay_phai.png
+71,Áo thun cổ tròn,Xanh Cốm,#CCFF00,ao_co_tron/06_xanh_com_CCFF00/mat_truoc.png,ao_co_tron/06_xanh_com_CCFF00/mat_sau.png,ao_co_tron/06_xanh_com_CCFF00/tay_trai.png,ao_co_tron/06_xanh_com_CCFF00/tay_phai.png
+71,Áo thun cổ tròn,Hồng Phấn,#DA70D6,ao_co_tron/07_hong_phan_DA70D6/mat_truoc.png,ao_co_tron/07_hong_phan_DA70D6/mat_sau.png,ao_co_tron/07_hong_phan_DA70D6/tay_trai.png,ao_co_tron/07_hong_phan_DA70D6/tay_phai.png
+71,Áo thun cổ tròn,Vàng Canh,#FFFF00,ao_co_tron/08_vang_canh_FFFF00/mat_truoc.png,ao_co_tron/08_vang_canh_FFFF00/mat_sau.png,ao_co_tron/08_vang_canh_FFFF00/tay_trai.png,ao_co_tron/08_vang_canh_FFFF00/tay_phai.png
+71,Áo thun cổ tròn,Vàng Mơ,#FFD700,ao_co_tron/09_vang_mo_FFD700/mat_truoc.png,ao_co_tron/09_vang_mo_FFD700/mat_sau.png,ao_co_tron/09_vang_mo_FFD700/tay_trai.png,ao_co_tron/09_vang_mo_FFD700/tay_phai.png
+71,Áo thun cổ tròn,Xanh Chuối,#7FFF00,ao_co_tron/10_xanh_chuoi_7FFF00/mat_truoc.png,ao_co_tron/10_xanh_chuoi_7FFF00/mat_sau.png,ao_co_tron/10_xanh_chuoi_7FFF00/tay_trai.png,ao_co_tron/10_xanh_chuoi_7FFF00/tay_phai.png
+71,Áo thun cổ tròn,Cam,#FF7F50,ao_co_tron/11_cam_FF7F50/mat_truoc.png,ao_co_tron/11_cam_FF7F50/mat_sau.png,ao_co_tron/11_cam_FF7F50/tay_trai.png,ao_co_tron/11_cam_FF7F50/tay_phai.png
+71,Áo thun cổ tròn,Đỏ Tươi,#FF0000,ao_co_tron/12_do_tuoi_FF0000/mat_truoc.png,ao_co_tron/12_do_tuoi_FF0000/mat_sau.png,ao_co_tron/12_do_tuoi_FF0000/tay_trai.png,ao_co_tron/12_do_tuoi_FF0000/tay_phai.png
+71,Áo thun cổ tròn,Xanh Thiên Thanh,#74D1ED,ao_co_tron/13_xanh_thien_thanh_74D1ED/mat_truoc.png,ao_co_tron/13_xanh_thien_thanh_74D1ED/mat_sau.png,ao_co_tron/13_xanh_thien_thanh_74D1ED/tay_trai.png,ao_co_tron/13_xanh_thien_thanh_74D1ED/tay_phai.png
+71,Áo thun cổ tròn,Xanh Bích,#0047AB,ao_co_tron/14_xanh_bich_0047AB/mat_truoc.png,ao_co_tron/14_xanh_bich_0047AB/mat_sau.png,ao_co_tron/14_xanh_bich_0047AB/tay_trai.png,ao_co_tron/14_xanh_bich_0047AB/tay_phai.png
+71,Áo thun cổ tròn,Xanh Đen,#29355C,ao_co_tron/15_xanh_den_29355C/mat_truoc.png,ao_co_tron/15_xanh_den_29355C/mat_sau.png,ao_co_tron/15_xanh_den_29355C/tay_trai.png,ao_co_tron/15_xanh_den_29355C/tay_phai.png
+77,Áo Thun Cổ Trụ,Trắng,#FCFCFC,ao_polo/01_trang_FCFCFC/mat_truoc.png,ao_polo/01_trang_FCFCFC/mat_sau.png,ao_polo/01_trang_FCFCFC/tay_trai.png,ao_polo/01_trang_FCFCFC/tay_phai.png
+77,Áo Thun Cổ Trụ,Đen,#000000,ao_polo/02_den_000000/mat_truoc.png,ao_polo/02_den_000000/mat_sau.png,ao_polo/02_den_000000/tay_trai.png,ao_polo/02_den_000000/tay_phai.png
+77,Áo Thun Cổ Trụ,Lam,#E6E6FA,ao_polo/03_lam_E6E6FA/mat_truoc.png,ao_polo/03_lam_E6E6FA/mat_sau.png,ao_polo/03_lam_E6E6FA/tay_trai.png,ao_polo/03_lam_E6E6FA/tay_phai.png
+77,Áo Thun Cổ Trụ,Thiên Thanh,#D1EAFF,ao_polo/04_thien_thanh_D1EAFF/mat_truoc.png,ao_polo/04_thien_thanh_D1EAFF/mat_sau.png,ao_polo/04_thien_thanh_D1EAFF/tay_trai.png,ao_polo/04_thien_thanh_D1EAFF/tay_phai.png
+77,Áo Thun Cổ Trụ,Vàng Mơ,#FFFDD0,ao_polo/05_vang_mo_FFFDD0/mat_truoc.png,ao_polo/05_vang_mo_FFFDD0/mat_sau.png,ao_polo/05_vang_mo_FFFDD0/tay_trai.png,ao_polo/05_vang_mo_FFFDD0/tay_phai.png
+77,Áo Thun Cổ Trụ,Xanh Ngọc,#7FFFD4,ao_polo/06_xanh_ngoc_7FFFD4/mat_truoc.png,ao_polo/06_xanh_ngoc_7FFFD4/mat_sau.png,ao_polo/06_xanh_ngoc_7FFFD4/tay_trai.png,ao_polo/06_xanh_ngoc_7FFFD4/tay_phai.png
+77,Áo Thun Cổ Trụ,Cam,#FF7F50,ao_polo/07_cam_FF7F50/mat_truoc.png,ao_polo/07_cam_FF7F50/mat_sau.png,ao_polo/07_cam_FF7F50/tay_trai.png,ao_polo/07_cam_FF7F50/tay_phai.png
+77,Áo Thun Cổ Trụ,Xanh Chuối,#50C878,ao_polo/08_xanh_chuoi_50C878/mat_truoc.png,ao_polo/08_xanh_chuoi_50C878/mat_sau.png,ao_polo/08_xanh_chuoi_50C878/tay_trai.png,ao_polo/08_xanh_chuoi_50C878/tay_phai.png
+77,Áo Thun Cổ Trụ,Xanh Bích,#003399,ao_polo/09_xanh_bich_003399/mat_truoc.png,ao_polo/09_xanh_bich_003399/mat_sau.png,ao_polo/09_xanh_bich_003399/tay_trai.png,ao_polo/09_xanh_bich_003399/tay_phai.png
+77,Áo Thun Cổ Trụ,Đỏ Tươi,#FF0000,ao_polo/10_do_tuoi_FF0000/mat_truoc.png,ao_polo/10_do_tuoi_FF0000/mat_sau.png,ao_polo/10_do_tuoi_FF0000/tay_trai.png,ao_polo/10_do_tuoi_FF0000/tay_phai.png

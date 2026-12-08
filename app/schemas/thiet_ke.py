@@ -30,7 +30,7 @@ PhongChu = Annotated[
 ]
 MauSacThanhPhan = Annotated[str, Field(max_length=20)]
 LoaiThanhPhan = Literal["chu", "hinh_anh", "bieu_tuong"]
-MatThietKe = Literal["mat_truoc", "mat_sau"]
+MatThietKe = Literal["mat_truoc", "mat_sau", "tay_trai", "tay_phai"]
 ToaDoVaKichThuoc = Annotated[Decimal, Field(max_digits=10, decimal_places=2)]
 GocXoayVaCoChu = Annotated[Decimal, Field(max_digits=8, decimal_places=2)]
 

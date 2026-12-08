@@ -17,6 +17,8 @@ from app.models import AnhTaiLen, BanThietKe, ChiTietBanThietKe, VungThietKe
 from app.schemas.san_xuat import AnhSanXuat, DuLieuSanXuat
 from app.schemas.thiet_ke import ThongTinChiTietBanThietKe
 from app.schemas.vung_thiet_ke import ThongTinVungThietKe
+from app.services.thiet_ke import dung_goc_nhin
+from app.services.vung_in import kiem_tra_phan_giao
 
 
 def giu_noi_dung_anh(duong_dan: str | None) -> str | None:
@@ -97,6 +99,9 @@ def bao_toan_ban_thiet_ke(phien_csdl: Session, ban_thiet_ke: BanThietKe) -> None
     for thanh_phan, vung, anh in cac_dong:
         if vung is None or vung.ma_san_pham != ban_thiet_ke.ma_san_pham:
             raise HTTPException(status_code=409, detail="Thiết kế có vùng in chưa hợp lệ để sản xuất")
+        if not dung_goc_nhin(thanh_phan.mat_thiet_ke, vung.vi_tri):
+            raise HTTPException(status_code=409, detail="Vùng in không khớp góc nhìn để sản xuất")
+        kiem_tra_phan_giao(ban_thiet_ke, thanh_phan, vung)
         if vung.ma_vung_thiet_ke not in cac_vung:
             thong_tin_vung = ThongTinVungThietKe.model_validate(vung)
             thong_tin_vung.anh_phu = giu_noi_dung_anh(vung.anh_phu)

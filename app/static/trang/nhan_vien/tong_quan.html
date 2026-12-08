@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Tổng quan nhân viên · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css">
+    <link rel="stylesheet" href="/css/nhan_vien.css">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/nhan_vien_tong_quan.js"></script>
+</head>
+<body class="trang-nhan-vien" data-trang-nhan-vien="tong-quan" data-vai-tro="nhan_vien">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <div id="nv-cho" class="nv-cho" role="status">Đang xác thực quyền truy cập…</div>
+    <div id="nv-khung" class="nv-bo-cuc" hidden>
+        <aside id="nv-sidebar" class="nv-sidebar" data-nv-sidebar aria-label="Điều hướng nhân viên"></aside>
+        <button id="nv-nen-menu" class="nv-nen-menu" type="button" aria-label="Đóng menu" hidden></button>
+        <div id="nv-noi-dung" class="nv-noi-dung">
+            <header class="nv-header" data-nv-header></header>
+            <main id="noi-dung" class="nv-main" tabindex="-1">
+                <div class="nv-dau-trang">
+                    <div><p class="nv-duong-dan">Không gian nhân viên</p><h1>Tổng quan</h1><p class="nv-chu-phu">Theo dõi đơn hàng và công việc cần xử lý.</p></div>
+                    <button id="nv-tai-lai" class="nut nut-chinh" type="button" disabled><i data-lucide="refresh-cw" aria-hidden="true"></i>Làm mới dữ liệu</button>
+                </div>
+                <p id="nv-thong-diep" class="nv-thong-diep" role="status">Đang đọc dữ liệu nhân viên…</p>
+                <section class="nv-cac-chi-so" aria-label="Tổng quan đơn hàng" aria-busy="true" id="nv-cac-chi-so">
+                    <article class="nv-the-chi-so nv-the-noi-bat"><div class="nv-nhan-chi-so"><h2>Chờ xác nhận</h2><i data-lucide="clock" aria-hidden="true"></i></div><strong id="nv-so-cho-xac-nhan">—</strong><p id="nv-mo-ta-xac-nhan">Đang tải dữ liệu</p></article>
+                    <article class="nv-the-chi-so"><div class="nv-nhan-chi-so"><h2>Đang sản xuất</h2><i data-lucide="printer" aria-hidden="true"></i></div><strong id="nv-so-san-xuat">—</strong><p id="nv-mo-ta-san-xuat">Đang tải dữ liệu</p></article>
+                    <article class="nv-the-chi-so"><div class="nv-nhan-chi-so"><h2 id="nv-nhan-giao">Đang giao</h2><i data-lucide="truck" aria-hidden="true"></i></div><strong id="nv-so-giao">—</strong><p id="nv-mo-ta-giao">Đang tải dữ liệu</p></article>
+                    <article class="nv-the-chi-so"><div class="nv-nhan-chi-so"><h2>Yêu cầu hủy</h2><i data-lucide="message-square-warning" aria-hidden="true"></i></div><strong id="nv-so-yeu-cau-huy">—</strong><p id="nv-mo-ta-huy">Đang tải dữ liệu</p></article>
+                </section>
+                <section class="nv-cong-viec" aria-labelledby="nv-tieu-de-danh-sach">
+                    <div class="nv-dau-danh-sach"><div><h2 id="nv-tieu-de-danh-sach">Đơn hàng cần xử lý</h2><p class="nv-chu-phu">Các đơn chưa hoàn tất, sắp theo ngày đặt cũ nhất.</p></div><div class="nv-loc"><label for="nv-loc-cong-viec">Công việc</label><select id="nv-loc-cong-viec" class="o-nhap" disabled><option value="tat-ca">Tất cả công việc</option><option value="xac-nhan">Chờ xác nhận</option><option value="san-xuat">Đang sản xuất</option><option value="giao-hang">Đang giao</option><option value="yeu-cau-huy">Yêu cầu hủy</option></select></div></div>
+                    <div id="nv-danh-sach" class="nv-vung-danh-sach" role="region" aria-labelledby="nv-tieu-de-danh-sach" tabindex="0" aria-live="polite" aria-busy="true"></div>
+                    <div class="nv-chan-danh-sach"><span id="nv-so-dong">Chưa tải danh sách</span><span>Chọn mã đơn để xem chi tiết và xử lý công việc tương ứng.</span></div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <noscript><p class="nv-cho">Bật JavaScript để xác thực và tải dữ liệu nhân viên.</p></noscript>
+</body>
+</html>

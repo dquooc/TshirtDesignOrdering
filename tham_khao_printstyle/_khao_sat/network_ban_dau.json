@@ -1,0 +1,428 @@
+[
+  {
+    "url": "https://printstyle.com.vn/tu-thiet-ke/?product_id=170",
+    "status": 200,
+    "loai": "document",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2021/11/logo-printstyle-e22-1.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2019/10/may-ao-thun-dong-phuc.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2021/12/BANNER-3D.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2019/10/mau-dong-phuc.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2019/10/bang-size.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/4785a.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/fc9b6.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/889c0.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/0e013.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/3b335.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/c173b.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/b4041.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/de7ef.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/63a69.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/0b62a.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/501f3.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/991e9.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/1bf72.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/82b18.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/9ed74.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/76d15.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/225fd.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/ab0aa.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/300ec.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/f2e89.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/57d0e.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/56a31.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/57069.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/x-javascript; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/98e49.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/6d2ad.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/f9fa3.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2024/12/banner-bhld-3.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2019/10/banner-1.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/plugins/a3-lazy-load/assets/images/lazy_placeholder.gif",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/gif"
+  },
+  {
+    "url": "https://printstyle.com.vn/zalo_logo.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/cache/minify/8cabf.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css; charset=utf-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/themes/teepro/assets/font/fontello.ttf?sts0d",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/octet-stream"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/plugins/netbase_solutions/assets/frontend/fonts/fontello.woff2?3677059",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/octet-stream"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/plugins/a3-lazy-load/assets/css/loading.gif",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/gif"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/plugins/dokan-lite/assets/vendors/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/octet-stream"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/index.php?product=71&parent=170",
+    "status": 200,
+    "loai": "document",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/logo-loading.gif",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/gif"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/logo-loading.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2020/10/printstyle-logo-2020.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2023/02/banner-vuong-2.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-content/uploads/2023/05/fanpage12.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/css/cache_all_files.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/themes/default/fonts/flaticon.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/themes/default/css/style.css",
+    "status": 200,
+    "loai": "stylesheet",
+    "mime": "text/css"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/photo.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-f1f485b5150458359966526268111069982.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/js/cache_all_files.js",
+    "status": 200,
+    "loai": "script",
+    "mime": "application/javascript"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-bg_flat_75_ffffff_40x100.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-icons_454545_256x240.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-icons_888888_256x240.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=prices",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/fontawesome-webfont.woff?v=4.1.0",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/font-woff"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/glyphicons-regular.woff",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/font-woff"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/glyphicons-halflings-regular.woff",
+    "status": 200,
+    "loai": "font",
+    "mime": "application/font-woff"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/Case/ao/dg-designer-4dcf4354146237658447896726710021304.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=colors",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/platform.php",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-b0bef4c9150458172415643518310033228.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6f0ca672150458173319702160510429470.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=fonts",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=prices",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=categories",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/data/fonts/hieu.jpg",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/jpeg"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/data/fonts/mau.png",
+    "status": 200,
+    "loai": "image",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://printstyle.com.vn/?wc-ajax=get_refreshed_fragments",
+    "status": 200,
+    "loai": "xhr",
+    "mime": "application/json; charset=UTF-8"
+  }
+]

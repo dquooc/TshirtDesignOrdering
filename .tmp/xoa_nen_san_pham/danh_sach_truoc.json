@@ -1,0 +1,74 @@
+[
+  {
+    "MaHinhAnh": 13,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_truoc",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/b85f5304b2955df58ae0cca6e5b34d26_trong_suot.png"
+  },
+  {
+    "MaHinhAnh": 14,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_trai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/a8b98f88d74d5f74a0f4cfe7a3ce0ab8_trong_suot.png"
+  },
+  {
+    "MaHinhAnh": 15,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_phai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/903956a217205dfaaddbf1726135571f_trong_suot.png"
+  },
+  {
+    "MaHinhAnh": 16,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_sau",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/7662d5e36caf583993964dacf8a15e67_trong_suot.png"
+  },
+  {
+    "MaHinhAnh": 17,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_trai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/a5fcf82f6f0959f99acdb307f6eba2db.png"
+  },
+  {
+    "MaHinhAnh": 18,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_phai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/eda5992b5fbb5849a52433751ab2fbb4.png"
+  },
+  {
+    "MaHinhAnh": 19,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_sau",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/3045c03f1bf2548387215b7761648391.png"
+  },
+  {
+    "MaHinhAnh": 20,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_truoc",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/4659924a9d1a5abfbe5c7c2c60643fbe.png"
+  }
+]

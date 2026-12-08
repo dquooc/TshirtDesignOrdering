@@ -1,0 +1,44 @@
+/* Chỉ dùng cho trang giỏ hàng. */
+.trang-gio-hang { background: #F7F7F5; color: #171717; }
+.trang-gio-hang .tieu-de-trang { font-size: clamp(28px, 3vw, 36px); }
+#thong-diep-gio { margin: 0 0 24px; font-size: 14px; overflow-wrap: anywhere; }
+.bo-cuc-gio { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: start; }
+#du-lieu-gio { display: grid; gap: 16px; min-width: 0; }
+.dong-gio { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 24px; padding: 24px; background: #FFFFFF; border: 1px solid #DDDDD8; border-radius: 12px; }
+.anh-dong-gio { aspect-ratio: 4 / 5; padding: 12px; border-radius: 8px; background: #F2F2F2; display: grid; place-items: center; align-self: start; font-size: 12px; text-align: center; }
+.anh-dong-gio img { width: 100%; height: 100%; object-fit: contain; }
+.noi-dung-dong-gio { min-width: 0; }
+.noi-dung-dong-gio h2 { font-size: 18px; line-height: 1.4; margin: 8px 0; overflow-wrap: anywhere; letter-spacing: -.02em; }
+.thong-tin-bien-the { font-size: 13px; color: #60605D; }
+.thong-tin-ban { display: block; margin-top: 8px; font-size: 13px; overflow-wrap: anywhere; }
+.gia-dong-gio { display: grid; gap: 8px; margin-top: 16px; font-size: 13px; }
+.gia-dong-gio > div, .gia-dong-gio summary, .dong-tom-tat { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.phi-in-gio summary { cursor: pointer; }
+.phi-in-gio summary::before { content: '+'; margin-right: -8px; }
+.phi-in-gio[open] summary::before { content: '−'; }
+.phi-in-gio p { margin-top: 8px; color: #60605D; }
+.canh-bao-gia { padding: 8px 12px; border-radius: 8px; background: #FFF0D4; color: #754400; font-size: 12px; margin-top: 16px; }
+.thao-tac-dong-gio { display: flex; gap: 16px; flex-wrap: wrap; align-items: end; margin-top: 16px; }
+.thao-tac-dong-gio label { display: block; font-size: 12px; margin-bottom: 8px; }
+.chon-so-luong { display: flex; align-items: center; gap: 8px; }
+.chon-so-luong input { width: 72px; min-height: 40px; padding: 8px; text-align: center; }
+.chon-so-luong button { width: 36px; height: 40px; border-radius: 8px; border: 1px solid #DDDDD8; background: white; color: #171717; font-size: 18px; }
+.chon-so-luong button:hover:not(:disabled) { border-color: #287A16; }
+.xoa-dong-gio { background: transparent; border: 0; color: #B91C1C; text-decoration: underline; padding: 8px 0; font-size: 13px; }
+.ton-dong-gio { margin-top: 8px; font-size: 12px; color: #60605D; }
+.tom-tat-gio { position: sticky; top: 24px; padding: 24px; border: 1px solid #DDDDD8; border-radius: 12px; background: #FFFFFF; }
+.tom-tat-gio h2 { font-size: 20px; margin-bottom: 24px; }
+.dong-tom-tat { font-size: 14px; margin-top: 16px; }
+.tong-tien-gio { border-top: 1px solid #DDDDD8; padding-top: 16px; }
+.tong-tien-gio strong { font-size: 20px; }
+.ghi-chu-gio { font-size: 12px; color: #60605D; margin-top: 16px; }
+#dat-hang { width: 100%; margin-top: 24px; }
+.trang-gio-hang button:disabled { opacity: .5; cursor: not-allowed; }
+@media (max-width: 900px) { .bo-cuc-gio { grid-template-columns: minmax(0, 1fr); gap: 24px; } .tom-tat-gio { position: static; } }
+@media (max-width: 600px) {
+    .dong-gio { grid-template-columns: 80px minmax(0, 1fr); gap: 16px; padding: 16px; }
+    .anh-dong-gio { padding: 8px; }
+    .noi-dung-dong-gio h2 { font-size: 16px; }
+    .gia-dong-gio > div, .gia-dong-gio summary { gap: 8px; }
+    .tom-tat-gio { padding: 24px 16px; }
+}

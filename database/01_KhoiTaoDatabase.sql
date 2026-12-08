@@ -288,7 +288,7 @@ CREATE NONCLUSTERED INDEX [IX_ChiTietBanThietKe_MaBanThietKe] ON dbo.[ChiTietBan
 
 ALTER TABLE dbo.[ChiTietBanThietKe] WITH CHECK ADD CONSTRAINT [CK_ChiTietBanThietKe_Loai] CHECK ([LoaiThanhPhan]='bieu_tuong' OR [LoaiThanhPhan]='hinh_anh' OR [LoaiThanhPhan]='chu');
 
-ALTER TABLE dbo.[ChiTietBanThietKe] WITH CHECK ADD CONSTRAINT [CK_ChiTietBanThietKe_Mat] CHECK ([MatThietKe]='mat_sau' OR [MatThietKe]='mat_truoc');
+ALTER TABLE dbo.[ChiTietBanThietKe] WITH CHECK ADD CONSTRAINT [CK_ChiTietBanThietKe_Mat] CHECK ([MatThietKe] IN ('mat_truoc', 'mat_sau', 'tay_trai', 'tay_phai'));
 
 ALTER TABLE dbo.[ChiTietDonHang] ADD CONSTRAINT [PK__ChiTietD__4B0B45DD13FD8B20] PRIMARY KEY CLUSTERED ([MaChiTietDonHang] ASC);
 
@@ -340,7 +340,7 @@ ALTER TABLE dbo.[HinhAnhSanPham] ADD CONSTRAINT [PK__HinhAnhS__A9C37A9B387DAFE1]
 
 CREATE NONCLUSTERED INDEX [IX_HinhAnhSanPham_MaSanPham] ON dbo.[HinhAnhSanPham] ([MaSanPham] ASC);
 
-ALTER TABLE dbo.[HinhAnhSanPham] WITH CHECK ADD CONSTRAINT [CK_HinhAnhSanPham_LoaiAnh] CHECK ([LoaiAnh]='khac' OR [LoaiAnh]='chi_tiet' OR [LoaiAnh]='ben_hong' OR [LoaiAnh]='mat_sau' OR [LoaiAnh]='mat_truoc');
+ALTER TABLE dbo.[HinhAnhSanPham] WITH CHECK ADD CONSTRAINT [CK_HinhAnhSanPham_LoaiAnh] CHECK ([LoaiAnh] IN ('mat_truoc', 'mat_sau', 'tay_trai', 'tay_phai', 'ben_hong', 'chi_tiet', 'khac'));
 
 ALTER TABLE dbo.[KichThuoc] ADD CONSTRAINT [PK__KichThuo__22BFD66476DEE876] PRIMARY KEY CLUSTERED ([MaKichThuoc] ASC);
 

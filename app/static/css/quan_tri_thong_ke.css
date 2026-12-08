@@ -1,0 +1,20 @@
+.bc-bieu-do-trang-thai { padding: 0 24px 24px; }
+.bc-dong-trang-thai { margin-bottom: 16px; }
+.bc-nhan-trang-thai { display: flex; align-items: start; justify-content: space-between; gap: 16px; font-size: 12px; margin-bottom: 8px; }
+.bc-nhan-trang-thai strong { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bc-nen-thanh { background: #F0F0ED; height: 12px; border-radius: 4px; overflow: hidden; }
+.bc-thanh { height: 100%; background: #7CFF4F; border-right: 1px solid #287A16; }
+.bc-thanh-huy { background: #999994; border-color: #60605D; }
+.bc-tom-tat-ton { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 0 24px 24px; }
+.bc-chi-so { padding: 16px; border-radius: 8px; background: #F7F7F5; border: 1px solid #E3E5E1; }
+.bc-chi-so dt { color: #60605D; font-size: 12px; }
+.bc-chi-so dd { margin: 12px 0 0; font-size: 24px; font-weight: 600; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.bc-bo-loc { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(160px, 1fr) minmax(0, 2fr); gap: 16px; padding: 0 24px 24px; }
+.bc-bo-loc label { display: block; font-size: 12px; color: #60605D; margin-bottom: 8px; }
+.bc-bo-loc .o-nhap { min-height: 40px; padding: 8px 12px; font-size: 13px; }
+.qt-chuyen-ky .o-nhap { width: 72px; min-height: 36px; padding: 8px; font-size: 12px; }
+.qt-vung-danh-sach td { max-width: 320px; overflow-wrap: anywhere; white-space: normal; }
+.qt-do-thi svg text { font-variant-numeric: tabular-nums; }
+@media (max-width: 1100px) { .bc-tom-tat-ton { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .bc-bo-loc { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .bc-tom-tat-ton, .bc-bo-loc { padding-inline: 16px; } .bc-bieu-do-trang-thai { padding-inline: 16px; } .bc-chi-so { padding: 12px; } .qt-chuyen-ky .hang { flex-wrap: wrap; } }

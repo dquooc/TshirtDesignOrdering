@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Quản lý đơn hàng · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css">
+    <link rel="stylesheet" href="/css/nhan_vien.css">
+    <link rel="stylesheet" href="/css/nhan_vien_don_hang.css">
+    <script src="/libs/fabric.min.js"></script>
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/nhan_vien_don_hang.js"></script>
+</head>
+<body class="trang-nhan-vien" data-trang-nhan-vien="don-hang" data-vai-tro="nhan_vien">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <div id="nv-cho" class="nv-cho" role="status">Đang xác thực quyền truy cập…</div>
+    <div id="nv-khung" class="nv-bo-cuc" hidden>
+        <aside id="nv-sidebar" class="nv-sidebar" data-nv-sidebar aria-label="Điều hướng nhân viên"></aside>
+        <button id="nv-nen-menu" class="nv-nen-menu" type="button" aria-label="Đóng menu" hidden></button>
+        <div id="nv-noi-dung" class="nv-noi-dung">
+            <header class="nv-header" data-nv-header></header>
+            <main id="noi-dung" class="nv-main" tabindex="-1">
+                <div class="nv-dau-trang"><div><p class="nv-duong-dan">Không gian nhân viên</p><h1>Quản lý đơn hàng</h1><p class="nv-chu-phu">Xem thiết kế đã đặt, xử lý sản xuất và giao hàng theo từng bước.</p></div><button id="nv-tai-don" class="nut nut-chinh" type="button" disabled><i data-lucide="refresh-cw" aria-hidden="true"></i>Làm mới dữ liệu</button></div>
+                <p id="nv-thong-diep-don" class="nv-thong-diep" role="status"></p>
+                <section class="nv-cong-viec" aria-labelledby="nv-tieu-de-don">
+                    <h2 id="nv-tieu-de-don" class="nv-don-tieu-de">Danh sách đơn hàng</h2>
+                    <div class="nv-bo-loc-don">
+                        <div><label for="nv-tim-don">Mã đơn hoặc tên người nhận</label><input id="nv-tim-don" class="o-nhap" type="search" placeholder="Tìm trong danh sách" autocomplete="off"></div>
+                        <div><label for="nv-trang-thai-don">Trạng thái</label><select id="nv-trang-thai-don" class="o-nhap"><option value="">Tất cả trạng thái</option></select></div>
+                        <div><label for="nv-sap-don">Sắp xếp</label><select id="nv-sap-don" class="o-nhap"><option value="moi-nhat">Mới nhất</option><option value="cu-nhat">Cũ nhất</option><option value="tien-giam">Tổng tiền cao nhất</option><option value="tien-tang">Tổng tiền thấp nhất</option></select></div>
+                    </div>
+                    <p class="nv-ghi-chu-don">API hiện có mã tài khoản và tên người nhận, chưa cung cấp tên chủ tài khoản khách hàng.</p>
+                    <p id="nv-tien-do-doc" class="nv-ghi-chu-don" role="status">Chưa tải danh sách</p>
+                    <div id="nv-bang-don" class="nv-vung-danh-sach" role="region" aria-labelledby="nv-tieu-de-don" tabindex="0" aria-busy="true"></div>
+                    <div class="nv-phan-trang"><span id="nv-so-don">—</span><div><label for="nv-kich-thuoc-trang">Mỗi trang</label><select id="nv-kich-thuoc-trang" class="o-nhap"><option value="10">10</option><option value="20">20</option><option value="50">50</option></select><button id="nv-trang-truoc" class="nut nut-vien" type="button" disabled aria-label="Trang trước">Trước</button><span id="nv-trang-hien-tai">—</span><button id="nv-trang-sau" class="nut nut-vien" type="button" disabled aria-label="Trang sau">Sau</button></div></div>
+                </section>
+                <section id="nv-chi-tiet-don" class="nv-chi-tiet-don" aria-label="Chi tiết đơn hàng" aria-busy="false"><p class="nv-chu-phu">Chọn một đơn để xem chi tiết.</p></section>
+            </main>
+        </div>
+    </div>
+    <dialog id="nv-hop-xac-nhan" aria-labelledby="nv-tieu-de-xac-nhan">
+        <h2 id="nv-tieu-de-xac-nhan">Cập nhật trạng thái đơn hàng</h2>
+        <p id="nv-mo-ta-xac-nhan"></p>
+        <p id="nv-loi-xac-nhan" role="alert"></p>
+        <div class="hang"><button id="nv-dong-xac-nhan" class="nut nut-vien" type="button">Quay lại</button><button id="nv-gui-xac-nhan" class="nut nut-chinh" type="button">Xác nhận chuyển trạng thái</button></div>
+    </dialog>
+    <dialog id="nv-hop-huy" aria-labelledby="nv-tieu-de-huy">
+        <form id="nv-form-huy">
+            <h2 id="nv-tieu-de-huy">Xử lý yêu cầu hủy</h2>
+            <p id="nv-mo-ta-huy"></p><p id="nv-yeu-cau-goc" class="nv-don-canh-bao"></p>
+            <div class="truong nv-ly-do-xu-ly"><label for="nv-ly-do-xu-ly">Lý do xử lý</label><textarea id="nv-ly-do-xu-ly" class="o-nhap" rows="4" maxlength="450" required aria-describedby="nv-goi-y-ly-do"></textarea><small id="nv-goi-y-ly-do">Bắt buộc, tối đa 450 ký tự theo giới hạn hệ thống.</small></div>
+            <p id="nv-loi-huy" role="alert"></p>
+            <div class="hang"><button id="nv-dong-huy" class="nut nut-vien" type="button">Quay lại</button><button id="nv-gui-huy" class="nut nut-chinh" type="submit">Xác nhận quyết định</button></div>
+        </form>
+    </dialog>
+    <noscript><p class="nv-cho">Bật JavaScript để xác thực và quản lý đơn hàng.</p></noscript>
+</body>
+</html>

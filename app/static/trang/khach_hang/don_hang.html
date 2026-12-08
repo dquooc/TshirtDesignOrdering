@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Đơn hàng của tôi · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css">
+    <link rel="stylesheet" href="/css/don_hang.css">
+    <script src="/libs/fabric.min.js"></script>
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/don_hang.js"></script>
+</head>
+<body data-trang="don-hang" class="trang-don-hang">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <header data-header></header>
+    <main id="noi-dung" class="khung khu-vuc">
+        <div class="tieu-de-muc hang giua"><h1 class="tieu-de-trang">Đơn hàng của tôi</h1><a class="lien-ket" href="/trang/khach_hang/tai_khoan.html">Tài khoản</a></div>
+        <p id="thong-diep-don" role="status"></p>
+        <div class="bo-cuc-don">
+            <aside aria-label="Danh sách đơn hàng" class="danh-sach-don">
+                <label for="loc-trang-thai">Trạng thái</label>
+                <select id="loc-trang-thai" class="o-nhap"><option value="">Tất cả</option></select>
+                <button id="tai-danh-sach" class="nut nut-vien" type="button" disabled>Tải lại danh sách</button>
+                <div id="cac-don" aria-live="polite"></div>
+            </aside>
+            <section id="chi-tiet-don" aria-label="Chi tiết đơn hàng" aria-busy="false"><p>Chọn một đơn để xem chi tiết.</p></section>
+        </div>
+    </main>
+    <dialog id="hop-huy-don" aria-labelledby="tieu-de-huy">
+        <form id="form-huy-don">
+            <h2 id="tieu-de-huy">Xác nhận hủy đơn</h2>
+            <p id="mo-ta-huy"></p>
+            <div class="truong"><label for="ly-do-huy">Lý do</label><textarea id="ly-do-huy" class="o-nhap" rows="3" required maxlength="450"></textarea></div>
+            <p id="loi-huy" role="alert"></p>
+            <div class="hang"><button id="dong-hop-huy" class="nut nut-vien" type="button">Quay lại</button><button id="xac-nhan-huy" class="nut nut-chinh" type="submit">Xác nhận</button></div>
+        </form>
+    </dialog>
+    <footer data-footer></footer>
+    <noscript><p class="khung">Bật JavaScript để đọc và quản lý đơn hàng.</p></noscript>
+</body>
+</html>

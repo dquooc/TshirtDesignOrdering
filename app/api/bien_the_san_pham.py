@@ -20,6 +20,22 @@ from app.schemas.bien_the_san_pham import (
 router = APIRouter(prefix="/bien-the", tags=["bien-the"])
 
 
+@router.get(
+    "/quan-tri/danh-sach", response_model=list[ThongTinBienTheSanPham],
+    dependencies=[Depends(yeu_cau_vai_tro("quan_tri"))],
+)
+def lay_tat_ca_bien_the_cho_quan_tri(
+    phien_csdl: Session = Depends(lay_phien_csdl),
+):
+    """Đọc đầy đủ biến thể và tồn hiện tại, gồm cả mục đã ngừng kinh doanh."""
+    try:
+        return phien_csdl.scalars(select(BienTheSanPham).order_by(
+            BienTheSanPham.ma_san_pham, BienTheSanPham.ma_bien_the,
+        )).all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(503, "Không thể đọc toàn bộ biến thể") from loi
+
+
 @router.get("/{ma_bien_the}", response_model=ThongTinBienTheSanPham)
 def lay_chi_tiet_bien_the(
     ma_bien_the: int,

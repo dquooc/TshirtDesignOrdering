@@ -1,0 +1,94 @@
+[
+  {
+    "MaHinhAnh": 13,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_truoc",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/b85f5304b2955df58ae0cca6e5b34d26_trong_suot.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\bf8092f74e46954c64a35a6610c44740b4177d0590da0b79cd05010400c6c8c5.png",
+    "ket_qua": "da_trong_suot"
+  },
+  {
+    "MaHinhAnh": 14,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_trai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/a8b98f88d74d5f74a0f4cfe7a3ce0ab8_trong_suot.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\daf707de7cb2dc58ce1c5617c21db855431e950cff146f624c256dd443c70fc2.png",
+    "ket_qua": "da_trong_suot"
+  },
+  {
+    "MaHinhAnh": 15,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_phai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/903956a217205dfaaddbf1726135571f_trong_suot.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\42469be0895294dbb9c3eb7b3a81f9685be16a51a7c15da3bc27a0db4267713d.png",
+    "ket_qua": "da_trong_suot"
+  },
+  {
+    "MaHinhAnh": 16,
+    "MaSanPham": 15,
+    "TenSanPham": "Áo thun cổ tròn",
+    "TenLoaiAo": "Áo thun cổ tròn",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_sau",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/7662d5e36caf583993964dacf8a15e67_trong_suot.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\1fa5f2a6a8afaf4cec2cb178508ebcffcd0ea15f93a2de02f42faa57a3a6b234.png",
+    "ket_qua": "da_trong_suot"
+  },
+  {
+    "MaHinhAnh": 17,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_trai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/a5fcf82f6f0959f99acdb307f6eba2db.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\027717ee5a4447a80a843f65439cedacb9c239320daab6c69f29b0ed78b7ea4d.png",
+    "duong_dan_moi": "app/static/hinh_anh/san_pham/a5fcf82f6f0959f99acdb307f6eba2db_tu_dong_xoa_nen.png",
+    "ket_qua": "da_xu_ly"
+  },
+  {
+    "MaHinhAnh": 18,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "tay_phai",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/eda5992b5fbb5849a52433751ab2fbb4.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\d44934433cb6ea68f320d2b7e1008c16ed6087ee7a6168f0e21f8cf0fa8308d1.png",
+    "duong_dan_moi": "app/static/hinh_anh/san_pham/eda5992b5fbb5849a52433751ab2fbb4_tu_dong_xoa_nen.png",
+    "ket_qua": "da_xu_ly"
+  },
+  {
+    "MaHinhAnh": 19,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_sau",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/3045c03f1bf2548387215b7761648391.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\d4c41d3afc7b40e810489214ecb075b01eed9fb93732eb803c1f1fe773808b83.png",
+    "duong_dan_moi": "app/static/hinh_anh/san_pham/3045c03f1bf2548387215b7761648391_tu_dong_xoa_nen.png",
+    "ket_qua": "da_xu_ly"
+  },
+  {
+    "MaHinhAnh": 20,
+    "MaSanPham": 16,
+    "TenSanPham": "Áo Polo Premium",
+    "TenLoaiAo": "Áo polo",
+    "MaBienThe": null,
+    "LoaiAnh": "mat_truoc",
+    "DuongDanAnh": "app/static/hinh_anh/san_pham/4659924a9d1a5abfbe5c7c2c60643fbe.png",
+    "sao_luu": "du_lieu_noi_bo\\anh_san_pham_goc\\49b2cfa971e4d100ae5a579ee2eb3561b971e39f3c9659153a99250a4ddf23ef.png",
+    "duong_dan_moi": "app/static/hinh_anh/san_pham/4659924a9d1a5abfbe5c7c2c60643fbe_tu_dong_xoa_nen.png",
+    "ket_qua": "da_xu_ly"
+  }
+]

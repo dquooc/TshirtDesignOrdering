@@ -14,7 +14,7 @@ DuongDanAnh = Annotated[
     Field(min_length=1, max_length=500, pattern=r"\S"),
     AfterValidator(lambda gia_tri: kiem_tra_do_dai_nvarchar(gia_tri, 500)),
 ]
-LoaiAnhSanPham = Literal["mat_truoc", "mat_sau", "ben_hong", "chi_tiet", "khac"]
+LoaiAnhSanPham = Literal["mat_truoc", "mat_sau", "tay_trai", "tay_phai", "ben_hong", "chi_tiet", "khac"]
 MaBienTheHinhAnh = Annotated[
     int, Field(ge=-GIA_TRI_INT_TOI_DA - 1, le=GIA_TRI_INT_TOI_DA)
 ]

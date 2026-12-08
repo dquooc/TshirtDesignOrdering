@@ -1,0 +1,232 @@
+[
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/index.php?product=71&parent=170",
+    "status": 200,
+    "loai": "document"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/css/cache_all_files.css",
+    "status": 200,
+    "loai": "stylesheet"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/themes/default/fonts/flaticon.css",
+    "status": 200,
+    "loai": "stylesheet"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/themes/default/css/style.css",
+    "status": 200,
+    "loai": "stylesheet"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/photo.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-f1f485b5150458359966526268111069982.jpg",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/js/cache_all_files.js",
+    "status": 200,
+    "loai": "script"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/fontawesome-webfont.woff?v=4.1.0",
+    "status": 200,
+    "loai": "font"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/glyphicons-regular.woff",
+    "status": 200,
+    "loai": "font"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-bg_flat_75_ffffff_40x100.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-icons_454545_256x240.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ui-icons_888888_256x240.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/fonts/glyphicons-halflings-regular.woff",
+    "status": 200,
+    "loai": "font"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/Case/ao/dg-designer-4dcf4354146237658447896726710021304.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=prices",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=colors",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/platform.php",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=fonts",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=prices",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=categories",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-b0bef4c9150458172415643518310033228.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6f0ca672150458173319702160510429470.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/data/fonts/hieu.jpg",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/data/fonts/mau.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/assets/images/ajax-loader.gif",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=cateArts",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/ajax.php?type=arts",
+    "status": 200,
+    "loai": "xhr"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/10502d5dd23cff77578cea951efd0c49.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/9c34c12b93e67335d647b30eec7be437.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/6624c51548618ef7be07dbf1c297e374.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/ab06ddaa9eb7b40dfc5f067f5b352de5.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/7671e1a42708c313355010dd29af4d91.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/0755030a30550f89b04bf1a89770653f.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/09da4293f2bff32e6318b68385f5b932.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/114472c7cb929665cb55254cb88e76bd.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/c3d4ea092140002fdede1b2c22642f44.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/364e6adcaa17a025de371ca32d3d8ddf.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/9c1762d9509ad3710e46790cda73db7a.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/60aed16575984ce7d23fcb2e034d4dd6.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/7ba493af92caa1b8b7b0041d944b838f.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/1b1665dac39fc819fa1951a03aa374fd.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/ee6f9c71b6d844ac48285ff5f07acfb3.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/979a6b4822017937afac9a8e1ea6c1c6.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/056e94484242f07920a06ed04a5716ad.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/tshirtecommerce/uploaded/cliparts/13/thumbs/38f1b4e39b7809c19859851da4dac41e.png",
+    "status": 200,
+    "loai": "image"
+  },
+  {
+    "url": "https://printstyle.com.vn/wp-admin/admin-ajax.php?action=woo_products_action",
+    "status": 200,
+    "loai": "xhr"
+  }
+]

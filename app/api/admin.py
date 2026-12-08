@@ -2,7 +2,7 @@
 
 from collections.abc import Sequence
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, Path, status
 from sqlalchemy import func, select, update
 from sqlalchemy.engine import RowMapping
 from sqlalchemy.exc import IntegrityError, SQLAlchemyError
@@ -15,8 +15,10 @@ from app.models import NguoiDung
 from app.schemas.nguoi_dung import (
     CapNhatNhanVien,
     CapNhatTrangThaiNhanVien,
+    CapNhatTrangThaiKhachHang,
     TaoNhanVien,
     ThongTinNguoiDung,
+    ThongTinTaiKhoanQuanTri,
 )
 
 
@@ -79,7 +81,7 @@ def tao_nhan_vien(
     return nhan_vien
 
 
-@router.get("/nhan-vien", response_model=list[ThongTinNguoiDung])
+@router.get("/nhan-vien", response_model=list[ThongTinTaiKhoanQuanTri])
 def lay_danh_sach_nhan_vien(
     phien_csdl: Session = Depends(lay_phien_csdl),
 ) -> Sequence[RowMapping]:
@@ -92,6 +94,8 @@ def lay_danh_sach_nhan_vien(
             NguoiDung.so_dien_thoai,
             NguoiDung.vai_tro,
             NguoiDung.trang_thai,
+            NguoiDung.ngay_tao,
+            NguoiDung.ngay_cap_nhat,
         )
         .where(NguoiDung.vai_tro == "nhan_vien")
         .order_by(NguoiDung.ma_nguoi_dung.asc())
@@ -142,6 +146,87 @@ def cap_nhat_nhan_vien(
         ) from loi
 
     return thong_tin
+
+
+@router.get("/khach-hang", response_model=list[ThongTinTaiKhoanQuanTri])
+def lay_danh_sach_khach_hang(
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> Sequence[RowMapping]:
+    """Đọc khách hàng cả hoạt động/đã khóa, chỉ chọn trường được phép công bố."""
+    cau_lenh = select(
+        NguoiDung.ma_nguoi_dung, NguoiDung.ho_ten, NguoiDung.email,
+        NguoiDung.so_dien_thoai, NguoiDung.vai_tro, NguoiDung.trang_thai,
+        NguoiDung.ngay_tao, NguoiDung.ngay_cap_nhat,
+    ).where(NguoiDung.vai_tro == "khach_hang").order_by(NguoiDung.ma_nguoi_dung)
+    try:
+        return phien_csdl.execute(cau_lenh).mappings().all()
+    except SQLAlchemyError as loi:
+        raise HTTPException(503, "Không thể đọc danh sách khách hàng") from loi
+
+
+@router.get("/khach-hang/{ma_khach_hang}", response_model=ThongTinTaiKhoanQuanTri)
+def doc_chi_tiet_khach_hang(
+    ma_khach_hang: int = Path(gt=0, le=2147483647),
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> NguoiDung:
+    try:
+        khach_hang = phien_csdl.scalar(select(NguoiDung).where(
+            NguoiDung.ma_nguoi_dung == ma_khach_hang,
+            NguoiDung.vai_tro == "khach_hang",
+        ))
+        if khach_hang is None:
+            raise HTTPException(404, "Không tìm thấy khách hàng")
+        return khach_hang
+    except SQLAlchemyError as loi:
+        raise HTTPException(503, "Không thể đọc thông tin khách hàng") from loi
+
+
+@router.get("/nhan-vien/{ma_nhan_vien}", response_model=ThongTinTaiKhoanQuanTri)
+def doc_chi_tiet_nhan_vien(
+    ma_nhan_vien: int = Path(gt=0, le=2147483647),
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> NguoiDung:
+    try:
+        nhan_vien = phien_csdl.scalar(select(NguoiDung).where(
+            NguoiDung.ma_nguoi_dung == ma_nhan_vien,
+            NguoiDung.vai_tro == "nhan_vien",
+        ))
+        if nhan_vien is None:
+            raise HTTPException(404, "Không tìm thấy nhân viên")
+        return nhan_vien
+    except SQLAlchemyError as loi:
+        raise HTTPException(503, "Không thể đọc thông tin nhân viên") from loi
+
+
+@router.patch("/khach-hang/{ma_khach_hang}/trang-thai", response_model=ThongTinTaiKhoanQuanTri)
+def cap_nhat_trang_thai_khach_hang(
+    du_lieu: CapNhatTrangThaiKhachHang,
+    ma_khach_hang: int = Path(gt=0, le=2147483647),
+    phien_csdl: Session = Depends(lay_phien_csdl),
+) -> ThongTinTaiKhoanQuanTri:
+    # Khóa/mở chỉ tác động khách hàng, không thể dùng mã quản trị hoặc nhân viên.
+    cau_lenh = select(NguoiDung).where(
+        NguoiDung.ma_nguoi_dung == ma_khach_hang,
+        NguoiDung.vai_tro == "khach_hang",
+    ).with_hint(NguoiDung.__table__, "WITH (UPDLOCK, HOLDLOCK)", dialect_name="mssql")
+    try:
+        khach_hang = phien_csdl.scalar(cau_lenh)
+        if khach_hang is None:
+            raise HTTPException(404, "Không tìm thấy khách hàng")
+        if khach_hang.trang_thai != du_lieu.trang_thai:
+            khach_hang.trang_thai = du_lieu.trang_thai
+            khach_hang.ngay_cap_nhat = func.sysdatetime()
+            phien_csdl.flush()
+            phien_csdl.refresh(khach_hang)
+        ket_qua = ThongTinTaiKhoanQuanTri.model_validate(khach_hang)
+        phien_csdl.commit()
+        return ket_qua
+    except HTTPException:
+        phien_csdl.rollback()
+        raise
+    except SQLAlchemyError as loi:
+        phien_csdl.rollback()
+        raise HTTPException(503, "Không thể cập nhật trạng thái khách hàng") from loi
 
 
 @router.patch("/nhan-vien/{ma_nhan_vien}/trang-thai", response_model=ThongTinNguoiDung)

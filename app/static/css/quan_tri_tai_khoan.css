@@ -1,0 +1,28 @@
+.tk-tieu-de { font-size: 18px; padding: 24px 24px 0; }
+.tk-bo-loc { display: grid; grid-template-columns: minmax(0, 2fr) minmax(180px, 1fr); gap: 24px; padding: 24px; }
+.tk-bo-loc label { display: block; font-size: 12px; color: #60605D; margin-bottom: 8px; }
+.tk-bo-loc .o-nhap { min-height: 40px; padding: 8px 12px; font-size: 13px; }
+.tk-ghi-chu { color: #60605D; font-size: 12px; padding: 0 24px 24px; overflow-wrap: anywhere; }
+dialog .tk-ghi-chu { padding: 16px 0; }
+.tk-phan-trang { padding: 16px 24px; border-top: 1px solid #E3E5E1; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 12px; }
+.tk-phan-trang > div { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.tk-phan-trang .o-nhap { width: 72px; min-height: 36px; padding: 8px; font-size: 12px; }
+.tk-phan-trang .nut, .tk-tac-vu .nut { min-height: 32px; padding: 8px 12px; font-size: 12px; }
+.tk-tac-vu { display: flex; flex-wrap: wrap; gap: 8px; min-width: 160px; }
+.tk-da-khoa { color: #754400; background: #FFF0D4; }
+.qt-vung-danh-sach .tk-van-ban { white-space: normal; min-width: 160px; max-width: 280px; overflow-wrap: anywhere; }
+.tk-chi-tiet { margin-top: 32px; }
+.tk-the-chi-tiet { padding: 24px; background: #FFFFFF; border: 1px solid #E3E5E1; border-radius: 12px; }
+.tk-dau-chi-tiet { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
+.tk-dau-chi-tiet h2 { font-size: 22px; margin-bottom: 12px; overflow-wrap: anywhere; }
+.tk-thuoc-tinh { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 16px 24px; margin-top: 24px; font-size: 13px; }
+.tk-thuoc-tinh dt { color: #60605D; }
+.tk-thuoc-tinh dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+#tk-hop-sua { width: min(560px, calc(100% - 32px)); }
+#tk-form .truong { margin-bottom: 24px; }
+#tk-form label { font-size: 13px; }
+#tk-form small { font-size: 12px; color: #60605D; }
+#tk-email[readonly] { background: #F7F7F5; }
+#tk-mo-ta-trang-thai { white-space: pre-wrap; overflow-wrap: anywhere; }
+.tk-loi { color: #B91C1C; font-size: 13px; margin: 16px 0; }
+@media (max-width: 600px) { .tk-bo-loc { grid-template-columns: minmax(0, 1fr); padding: 16px; gap: 16px; } .tk-ghi-chu { padding-inline: 16px; } .tk-tieu-de { padding-inline: 16px; } .tk-phan-trang { padding-inline: 16px; } .tk-the-chi-tiet { padding: 16px; } .tk-thuoc-tinh { grid-template-columns: minmax(0, 1fr); gap: 4px; } .tk-thuoc-tinh dd { margin-bottom: 12px; } }

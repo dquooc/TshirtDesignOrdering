@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+    <title>Tổng quan quản trị · TDO</title>
+    <link rel="stylesheet" href="/css/chung.css"><link rel="stylesheet" href="/css/quan_tri.css"><link rel="stylesheet" href="/css/quan_tri_tong_quan.css">
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script type="module" src="/js/quan_tri_tong_quan.js"></script>
+</head>
+<body class="trang-quan-tri" data-trang-quan-tri="tong-quan" data-vai-tro="quan_tri">
+    <a class="bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <div id="qt-cho" class="qt-cho" role="status">Đang xác thực quyền truy cập…</div>
+    <div id="qt-khung" class="qt-bo-cuc" hidden>
+        <aside id="qt-sidebar" class="qt-sidebar" data-qt-sidebar aria-label="Điều hướng quản trị"></aside>
+        <button id="qt-nen-menu" class="qt-nen-menu" type="button" aria-label="Đóng menu" hidden></button>
+        <div id="qt-noi-dung" class="qt-noi-dung">
+            <header class="qt-header" data-qt-header></header>
+            <main id="noi-dung" class="qt-main" tabindex="-1">
+                <div class="qt-dau-trang"><div><p class="qt-duong-dan">Không gian quản trị</p><h1>Tổng quan kinh doanh</h1><p class="qt-chu-phu">Đơn hàng, khách hàng và tồn kho trong một góc nhìn.</p></div><button id="qt-tai-lai" type="button" class="nut nut-chinh" disabled><i data-lucide="refresh-cw" aria-hidden="true"></i>Làm mới dữ liệu</button></div>
+                <form id="qt-bo-loc-form" class="qt-bo-loc" aria-label="Phạm vi thống kê">
+                    <div><label for="qt-tu-ngay">Từ ngày</label><input id="qt-tu-ngay" class="o-nhap" type="date"></div>
+                    <div><label for="qt-den-ngay">Đến ngày</label><input id="qt-den-ngay" class="o-nhap" type="date"></div>
+                    <div><label for="qt-nhom">Nhóm giá trị đơn theo</label><select id="qt-nhom" class="o-nhap"><option value="ngay">Ngày</option><option value="thang" selected>Tháng</option><option value="nam">Năm</option></select></div>
+                    <div><label for="qt-nguong">Ngưỡng sắp hết (áo)</label><input id="qt-nguong" class="o-nhap" type="number" value="5" min="0" max="2147483647" step="1" required></div>
+                    <button id="qt-ap-dung" class="nut nut-vien" type="submit">Áp dụng</button>
+                </form>
+                <p id="qt-thong-diep" class="qt-thong-diep" role="status"></p>
+                <p id="qt-pham-vi" class="qt-pham-vi">Chưa tải báo cáo.</p>
+                <section id="qt-cac-chi-so" class="qt-cac-chi-so" aria-label="Các chỉ số tổng quan" aria-busy="true">
+                    <article class="qt-the-chi-so"><div class="qt-nhan-chi-so"><h2>Tổng đơn hàng</h2><i data-lucide="shopping-bag" aria-hidden="true"></i></div><strong id="qt-so-don">—</strong><p id="qt-mo-ta-don">Đang đọc dữ liệu</p></article>
+                    <article class="qt-the-chi-so"><div class="qt-nhan-chi-so"><h2>Khách hàng</h2><i data-lucide="users" aria-hidden="true"></i></div><strong id="qt-so-khach">—</strong><p id="qt-mo-ta-khach">Đang đọc dữ liệu</p></article>
+                    <article class="qt-the-chi-so"><div class="qt-nhan-chi-so"><h2>Sản phẩm hiện tại</h2><i data-lucide="shirt" aria-hidden="true"></i></div><strong id="qt-so-san-pham">—</strong><p id="qt-mo-ta-san-pham">Đang đọc dữ liệu</p></article>
+                    <article class="qt-the-chi-so qt-the-noi-bat"><div class="qt-nhan-chi-so"><h2>Giá trị đơn đã giao</h2><i data-lucide="package-check" aria-hidden="true"></i></div><strong id="qt-gia-tri-don">—</strong><p id="qt-mo-ta-gia-tri">Chưa phải doanh thu thực thu</p></article>
+                </section>
+                <div class="qt-luoi-bao-cao">
+                    <section class="qt-cong-viec" aria-labelledby="qt-tieu-de-gia-tri">
+                        <div class="qt-dau-danh-sach"><h2 id="qt-tieu-de-gia-tri">Giá trị đơn đã giao theo kỳ</h2></div>
+                        <p class="qt-canh-bao">Giá trị đơn đã giao chưa phải doanh thu thực thu. Chưa có xác nhận số tiền đã thu.</p>
+                        <div id="qt-bieu-do" class="qt-do-thi" aria-busy="true"></div>
+                        <div class="qt-chuyen-ky"><span id="qt-pham-vi-ky">—</span><div class="hang"><button id="qt-ky-truoc" type="button" class="nut nut-vien" disabled>Kỳ trước</button><button id="qt-ky-sau" type="button" class="nut nut-vien" disabled>Kỳ sau</button></div></div>
+                        <details class="qt-du-lieu-ky"><summary>Xem số liệu của các kỳ đang hiển thị</summary><div id="qt-bang-ky" class="bang-cuon" tabindex="0"></div></details>
+                        <div id="qt-co-so-gia-tri" class="qt-ghi-chu"></div>
+                    </section>
+                    <section class="qt-cong-viec" aria-labelledby="qt-tieu-de-trang-thai"><div class="qt-dau-danh-sach"><h2 id="qt-tieu-de-trang-thai">Đơn theo trạng thái</h2></div><div id="qt-trang-thai-don" class="qt-vung-danh-sach" tabindex="0" aria-busy="true"></div><p id="qt-co-so-tong-quan" class="qt-ghi-chu"></p></section>
+                </div>
+                <div class="qt-luoi-bao-cao">
+                    <section class="qt-cong-viec" aria-labelledby="qt-tieu-de-san-pham"><div class="qt-dau-danh-sach"><h2 id="qt-tieu-de-san-pham">Top sản phẩm trong đơn đã giao</h2></div><p id="qt-so-ao" class="qt-ghi-chu">Chưa tải số áo đã giao.</p><div id="qt-top-san-pham" class="qt-vung-danh-sach" tabindex="0" aria-busy="true"></div><p class="qt-ghi-chu">Giá trị dòng hàng đã lưu, trước khoản giảm giá cấp đơn. Tối đa 5 sản phẩm theo số áo đã giao.</p></section>
+                    <section class="qt-cong-viec qt-ton-kho" aria-labelledby="qt-tieu-de-ton"><div class="qt-dau-danh-sach"><h2 id="qt-tieu-de-ton">Cảnh báo tồn kho</h2></div><div class="qt-dieu-huong-ton"><label for="qt-loc-ton">Nhóm cảnh báo</label><select id="qt-loc-ton" class="o-nhap"><option value="het_hang">Hết hàng</option><option value="sap_het_hang">Sắp hết hàng</option></select></div><p id="qt-tom-tat-ton" class="qt-ghi-chu">Đang đọc tồn kho.</p><div id="qt-canh-bao-ton" class="qt-vung-danh-sach" tabindex="0" aria-busy="true"></div><div class="qt-chuyen-ky"><span id="qt-trang-ton">—</span><div class="hang"><button id="qt-ton-truoc" class="nut nut-vien" type="button" disabled>Trước</button><button id="qt-ton-sau" class="nut nut-vien" type="button" disabled>Sau</button></div></div><p id="qt-co-so-ton" class="qt-ghi-chu"></p></section>
+                </div>
+            </main>
+        </div>
+    </div>
+    <noscript><p class="qt-cho">Bật JavaScript để xác thực và đọc báo cáo quản trị.</p></noscript>
+</body>
+</html>

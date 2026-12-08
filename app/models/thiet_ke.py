@@ -68,7 +68,10 @@ class BanThietKe(Base):
 
 class ChiTietBanThietKe(Base):
     __tablename__ = "ChiTietBanThietKe"
-    __table_args__ = {"schema": "dbo"}
+    __table_args__ = (
+        CheckConstraint("MatThietKe IN ('mat_truoc', 'mat_sau', 'tay_trai', 'tay_phai')", name="CK_ChiTietBanThietKe_Mat"),
+        {"schema": "dbo"},
+    )
 
     ma_chi_tiet = Column("MaChiTiet", Integer, primary_key=True, autoincrement=True)
     ma_vung_thiet_ke = Column(

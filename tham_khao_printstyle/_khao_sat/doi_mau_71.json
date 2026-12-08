@@ -1,0 +1,512 @@
+[
+  {
+    "ten": "Trắng",
+    "hex": "FFFFFF",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/Case/ao/dg-designer-4dcf4354146237658447896726710021304.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/Case/ao/dg-designer-4dcf4354146237658447896726710021304.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-b0bef4c9150458172415643518310033228.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-b0bef4c9150458172415643518310033228.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-6f0ca672150458173319702160510429470.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6f0ca672150458173319702160510429470.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-9ecff545150458173066217894810716123.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-9ecff545150458173066217894810716123.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Đen",
+    "hex": "000000",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-9adeb82f150458416837169391810345889.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-9adeb82f150458416837169391810345889.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-2b64c2f1150458417172378053910835069.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-2b64c2f1150458417172378053910835069.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-4de7542415045841757820431861079735.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-4de7542415045841757820431861079735.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-64f07f01150458417382084332710217810.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-64f07f01150458417382084332710217810.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Xám",
+    "hex": "C0C0C0",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-9996535e150458462867387534411071149.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-9996535e150458462867387534411071149.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-5446f217150458463120302537510674548.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-5446f217150458463120302537510674548.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-8d8f733a150458463861588037710235587.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-8d8f733a150458463861588037710235587.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-6a5889bb150458463560386858310581842.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6a5889bb150458463560386858310581842.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Hồng Dâu",
+    "hex": "FFC0CB",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-82edc5c9150458484038942756710428194.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-82edc5c9150458484038942756710428194.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-3eb2f1a0150458484379041120710123280.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-3eb2f1a0150458484379041120710123280.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-515ab26c15045848482812897081108220.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-515ab26c15045848482812897081108220.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-b1bc40d0150458484693243866310908756.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-b1bc40d0150458484693243866310908756.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Xanh Biển",
+    "hex": "D1EAFF",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-65d90fc615045852795949258741044678.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-65d90fc615045852795949258741044678.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-5f8b73c015045853045025913641093159.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-5f8b73c015045853045025913641093159.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-6354461b15045853083883947201011157.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6354461b15045853083883947201011157.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-f6a673f0150458530682725168510812846.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-f6a673f0150458530682725168510812846.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Xanh Cốm",
+    "hex": "CCFF00",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-5516adb1150458559390092615810638843.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-5516adb1150458559390092615810638843.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-af5baf59150458558784512395710976145.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-af5baf59150458558784512395710976145.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-9fe97fff15045855919033448691093328.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-9fe97fff15045855919033448691093328.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-dc5c768b150458558964446923711029508.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-dc5c768b150458558964446923711029508.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Hồng Phấn",
+    "hex": "DA70D6",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-f60f6b0d150458576184968176410991187.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-f60f6b0d150458576184968176410991187.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-4b29fa4e150458771256611218211059533.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-4b29fa4e150458771256611218211059533.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-b2b7c555150458772294404788210185828.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-b2b7c555150458772294404788210185828.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-843a4d7f150458771973685437510435491.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-843a4d7f150458771973685437510435491.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Vàng Canh",
+    "hex": "FFFF00",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-383beaea150458592823395974911109438.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-383beaea150458592823395974911109438.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-e474e852150458593193383822010475006.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-e474e852150458593193383822010475006.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-0b5e29aa150458593416412953110768718.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-0b5e29aa150458593416412953110768718.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-f3c89b7b150458593254047538710208250.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-f3c89b7b150458593254047538710208250.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Vàng Mơ",
+    "hex": "FFD700",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-f42c7f9c150458609441928699510715319.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-f42c7f9c150458609441928699510715319.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-6084e82a150458609671955155010457844.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6084e82a150458609671955155010457844.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-ac2a728f150458610021091773610439893.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-ac2a728f150458610021091773610439893.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-e68d3c64150458609830459692310986679.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-e68d3c64150458609830459692310986679.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Xanh Chuối",
+    "hex": "7FFF00",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-277281aa15045863115280136751055991.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-277281aa15045863115280136751055991.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-dd409260150458630526953896510788838.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-dd409260150458630526953896510788838.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-5848ad95150458630945814350510506285.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-5848ad95150458630945814350510506285.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-6354461b150458630888765550410601916.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6354461b150458630888765550410601916.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Cam",
+    "hex": "FF7F50",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-532923f1150458657793982970210887087.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-532923f1150458657793982970210887087.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-61bdf049150458657985586844810032656.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-61bdf049150458657985586844810032656.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-82debd8a150458658397643992410207969.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-82debd8a150458658397643992410207969.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-d30960ce150458658113179953510845484.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-d30960ce150458658113179953510845484.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Đỏ Tươi",
+    "hex": "FF0000",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-c2368d3d150458693889135849110648719.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-c2368d3d150458693889135849110648719.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-97785e05150458693256724956110433443.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-97785e05150458693256724956110433443.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-03793ef7150458693643472890710632621.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-03793ef7150458693643472890710632621.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-6dd4e10e150458693424466444210463133.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-6dd4e10e150458693424466444210463133.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Xanh Thiên Thanh",
+    "hex": "74D1ED",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-77143919150458817798586096910659392.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-77143919150458817798586096910659392.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-cd81cfd0150458817114802731410867445.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-cd81cfd0150458817114802731410867445.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-ee0e9524150458817548567556110907317.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-ee0e9524150458817548567556110907317.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-04600eed150458817393146662011001667.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-04600eed150458817393146662011001667.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Xanh Bích",
+    "hex": "0047AB",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-8e065119150458697377298425810324806.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-8e065119150458697377298425810324806.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-978d7667150458696772512228010861971.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-978d7667150458696772512228010861971.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-f3be5eb7150458697156813389810812803.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-f3be5eb7150458697156813389810812803.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/ao co tron/dg-designer-322f6246150458696930967214710533616.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/ao%20co%20tron/dg-designer-322f6246150458696930967214710533616.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "ten": "Xanh Đen",
+    "hex": "29355C",
+    "anh_dom": [
+      {
+        "id": "front-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-335cd1b9150458752670977985110698675.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-335cd1b9150458752670977985110698675.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "back-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-c78c3474150458752031658042910734328.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-c78c3474150458752031658042910734328.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "left-img-images-0",
+        "src": "http://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-08048a9c150458752567542956210284616.png",
+        "currentSrc": "https://printstyle.com.vn/tshirtecommerce//uploaded/design/dg-designer-08048a9c150458752567542956210284616.png",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": "right-img-images-0",
+        "src": "http://printstyle.vn/tshirtecommerce//uploaded/design/dg-designer-4572101f150458752394243176510755250.png",
+        "currentSrc": "https://printstyle.vn/tshirtecommerce//uploaded/design/dg-designer-4572101f150458752394243176510755250.png",
+        "width": 500,
+        "height": 500
+      }
+    ]
+  }
+]

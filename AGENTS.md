@@ -4,6 +4,7 @@
 
 - Khi bắt đầu phiên mới, đọc file này, `docs/NGHIEP_VU.md` và `docs/TIEN_DO.md`.
 - Tham khảo `docs/LICH_SU_PROMPT.md` khi cần biết yêu cầu gốc hoặc lý do của quyết định trước đó.
+- Trước mọi nhiệm vụ thiết kế hoặc sửa giao diện, đọc và tuân thủ `docs/UI_UX.md`.
 - Sau mỗi nhiệm vụ, cập nhật `docs/TIEN_DO.md` và thêm mục vào `docs/LICH_SU_PROMPT.md`.
 - Khi người dùng thay đổi nghiệp vụ, cập nhật `docs/NGHIEP_VU.md` theo quyết định được chấp thuận.
 - Giữ nội dung lịch sử đã có. Cập nhật file hiện có, tránh tạo tài liệu trùng hoặc ghi đè làm mất nội dung.
@@ -17,12 +18,20 @@
 ## Công nghệ và kiến trúc
 
 - Backend dùng Python, FastAPI, SQLAlchemy và SQL Server.
-- Frontend dùng HTML, CSS và JavaScript. Hiện chưa có giao diện người dùng trong repository, Swagger UI phục vụ gọi API.
+- Frontend dùng HTML5, CSS3 và JavaScript thuần trong `app/static`, Fetch API, Be Vietnam Pro và Lucide Icons. Không tự thay bằng React/Vue/Angular/Bootstrap. Cách chạy qua proxy phát triển nằm trong `docs/FRONTEND.md`.
 - Giữ cấu trúc `app/api`, `app/core`, `app/db`, `app/models`, `app/schemas`, `app/services` và `app/static`.
 - API tiếp nhận request, phân quyền, gọi Services và trả response đối với các luồng đã tách nghiệp vụ.
 - Services ưu tiên cho nghiệp vụ phức tạp như đơn hàng, giỏ hàng, tính giá, tồn kho, sao chép thiết kế và bảo toàn dữ liệu sản xuất.
 - Không tự ý refactor các API CRUD đơn giản hoặc mở rộng phạm vi nhiệm vụ.
 - Tránh circular import. Services không import router API.
+
+## Quy chuẩn giao diện
+
+- Tuân thủ `docs/UI_UX.md`: Modern Minimalist, nhận diện đen – xanh lá, hiện đại, tối giản và có chất streetwear.
+- Dùng Be Vietnam Pro, bo góc 8–12px, khoảng cách theo hệ 8px. Button primary xanh lá/chữ đen; secondary nền tối/chữ trắng/viền xám hoặc xanh lá.
+- Giữ trang khách hàng sáng, sạch; trang thiết kế có toolbar/panel tối và canvas sáng; dashboard có sidebar đen, card xám đậm và số liệu nhấn xanh lá.
+- Dùng đúng mã màu đã chốt trong tài liệu UI/UX. Ít hiệu ứng, không lạm dụng gradient hoặc glassmorphism.
+- Không tự đổi phong cách hoặc triển khai màn hình ngoài phạm vi được giao. Cập nhật tài liệu UI/UX khi người dùng chấp thuận thay đổi quy chuẩn.
 
 ## Quy ước code
 
@@ -32,6 +41,16 @@
 - Tận dụng hàm, schema, model và dependency hiện có, tránh viết trùng logic.
 - Tránh overengineering, tầng trung gian và helper không cần thiết. Không ép dùng chung hàm khi nghiệp vụ hoặc cơ chế khóa khác nhau.
 - Tính tiền bằng `Decimal`, truy vấn giá chính thức từ backend.
+
+### Code cơ bản cho đồ án — áp dụng lâu dài
+
+- Viết code cơ bản, phù hợp trình độ sinh viên; dễ đọc, dễ hiểu và dễ giải thích khi bảo vệ.
+- Dùng HTML, CSS, JavaScript thuần và Python/FastAPI theo kiến trúc hiện tại.
+- Ưu tiên hàm thông thường, `if/else`, vòng lặp và kỹ thuật cơ bản. Không viết quá cô đọng gây khó hiểu.
+- Không lạm dụng design pattern, abstraction hoặc kỹ thuật nâng cao. Không chia nhiều hàm/file nhỏ khi không cần thiết.
+- Tên hàm, biến tự định nghĩa dùng tiếng Việt không dấu; comment tiếng Việt ngắn tại các đoạn nghiệp vụ quan trọng.
+- Giao diện chuyên nghiệp nhưng source code đơn giản, dễ bảo trì. Không refactor chức năng đã hoàn thành chỉ để đổi phong cách code.
+- Đơn giản hóa không được đánh đổi bảo mật, phân quyền, kiểm tra nghiệp vụ hoặc tính toàn vẹn dữ liệu.
 
 ## Dữ liệu và phạm vi thay đổi
 
@@ -57,3 +76,12 @@
 - Không lặp lại các bước phân tích hoặc kiểm tra đã đủ kết luận.
 - Báo cáo ngắn gọn, đúng trọng tâm. Không khẳng định đã kiểm thử nếu chưa thực hiện.
 - Khi dẫn kết quả kiểm tra cũ, ghi rõ đó là kết quả của nhiệm vụ trước, không phải lần chạy mới.
+
+
+## Ảnh áo trắng và đổi màu trong Studio — áp dụng từ 07/12/2026
+
+- Mỗi sản phẩm có thể dùng một bộ bốn ảnh áo trắng, ưu tiên ảnh chung MaBienThe=NULL; không bắt upload lặp theo màu hoặc size. Ảnh riêng đúng màu được ưu tiên khi chọn mới; các size cùng màu dùng chung ảnh.
+- Màu mới lấy HEX thực tế từ MauSac qua biến thể hợp lệ. Chỉ áp dụng filter Fabric lên ảnh nền áo trắng đã tách nền; phải kiểm tra alpha/nền và độ trắng trước khi tô, không tô toàn ảnh có nền trắng/xám chưa tách.
+- Không tự tách nền khi chưa được người dùng yêu cầu rõ. Khi được yêu cầu xử lý ảnh thật, tạo alpha offline, giữ nguyên kích thước/vị trí/RGB phần áo và giữ bản gốc. Không giả ảnh đúng màu hoặc đổi màu Canvas/chữ/ảnh khách/Art. Giữ tọa độ vùng Admin và dữ liệu thiết kế; không tạo file vật lý cho mỗi màu.
+- Lưu màu, MaBienThe và cách hiển thị trong JSON thiết kế hiện có. Mở lại giữ HEX/ảnh nguồn/cách tô đã lưu; bản cũ chưa có thông tin màu không được tự tô lại hoặc tự ghi. Đổi màu chủ động là lựa chọn mới theo danh mục hiện tại.
+- Màu mô phỏng chỉ tham khảo, không thay dữ liệu màu/giá/tồn kho chính thức. Ảnh không đủ điều kiện được báo rõ, vẫn thiết kế/lưu nháp; chưa xác nhận thêm giỏ cho mặt có thành phần nhưng không mô phỏng được màu yêu cầu.
