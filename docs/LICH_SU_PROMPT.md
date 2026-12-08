@@ -2699,3 +2699,8 @@ Theo yêu cầu, xóa duy nhất mục Vùng thiết kế trong menu của js/qu
 ## Xuất tài liệu ôn tập source TDO — 09/12/2026
 
 Người dùng yêu cầu lưu bài học thành Markdown trong docs/ON_TAP, trước mắt chỉ lộ trình và toàn bộ Bài 1 đã giảng, không rút gọn. Đã tạo 00_LO_TRINH_ON_TAP.md và 01_KIEN_TRUC_DU_AN.md bằng UTF-8, giữ đủ13phần Bài1 với trích code, file/số dòng, Mermaid, ví dụ, hỏi đáp và5câu vấn đáp. Lộ trình ghi tên/phạm vi13bài và chỉ liên kết tới bài đã có; chưa tạo file Bài2–13, chỉ tạo khi người học yêu cầu. Bài1 ghi rõ đây là bản xuất buổi giảng, số dòng là mốc đã đọc lúc giảng; không tuyên bố đối chiếu lại runtime. Rà mã hóa, các phần và hàng rào khối code; không sửa source/database hoặc đọc .env, không chạy test, không commit/push.
+
+
+## Đổi sang ôn trực tiếp từng file source — 09/12/2026
+
+Người dùng đổi phương pháp: đọc từng file từ đầu tới cuối, giải thích import/biến/hàm/tham số/cú pháp/luồng gọi/bảng/lỗi/lý do và hậu quả sửa sai, ưu tiên hiểu code; API cần method/endpoint/Schema/Depends/quyền/transaction. Đã tạo docs/ON_TAP_CODE/00_LO_TRINH.md đối chiếu57file Python Backend hiện có, bổ sung Models/Schemas/Services hỗ trợ ảnh-vùng/API chẩn đoán và file khởi tạo gói. Chỉ tạo bài đầu 01_MAIN.md: phân tích đủ62dòng app/main.py,16router,app,handler và hai comprehension, phản hồi422, trường hợp không có endpoint/transaction, Mermaid và vấn đáp. Giữ docs/ON_TAP cũ; các bài tiếp theo chờ yêu cầu. Rà UTF-8/Markdown và khối code trích khớp source, không import/chạy ứng dụng, không đọc .env hoặc thay database/source, không chạy test/commit/push.
